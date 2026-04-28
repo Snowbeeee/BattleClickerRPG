@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_stat_card_modern"
+    android:padding="12dp"
+    android:layout_marginBottom="8dp">
+
+    <FrameLayout
+        android:id="@+id/iconContainer"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:background="@drawable/bg_dinero_pill"
+        android:backgroundTint="#46332B"
+        android:padding="1dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <ImageView
+            android:id="@+id/imgItemIcon"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/ic_launcher_background"/>
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/txtItemNombre"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="8dp"
+        android:textColor="#F3E9E1"
+        android:textStyle="bold"
+        android:letterSpacing="0.05"
+
+        android:maxLines="1"
+        app:autoSizeTextType="uniform"
+        app:autoSizeMinTextSize="12sp"
+        app:autoSizeMaxTextSize="16sp"
+        app:autoSizeStepGranularity="1sp"
+
+        app:layout_constraintStart_toEndOf="@+id/iconContainer"
+        app:layout_constraintEnd_toStartOf="@+id/barrierPrice"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/txtItemDescripcion"/>
+
+
+    <TextView
+        android:id="@+id/txtItemDescripcion"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:textColor="#BFAE9E"
+        android:textSize="12sp"
+
+        android:maxLines="3"
+        android:ellipsize="end"
+
+        app:layout_constraintStart_toStartOf="@+id/txtItemNombre"
+        app:layout_constraintEnd_toEndOf="@+id/txtItemNombre"
+        app:layout_constraintTop_toBottomOf="@+id/txtItemNombre"
+        app:layout_constraintBottom_toTopOf="@+id/txtItemCantidad"/>
+
+    <TextView
+        android:id="@+id/txtItemCantidad"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textColor="#D7C2B0"
+        android:layout_marginTop="2dp"
+
+        android:maxLines="1"
+        app:autoSizeTextType="uniform"
+        app:autoSizeMinTextSize="10sp"
+        app:autoSizeMaxTextSize="12sp"
+        app:autoSizeStepGranularity="1sp"
+
+        app:layout_constraintStart_toStartOf="@+id/txtItemDescripcion"
+        app:layout_constraintEnd_toEndOf="@+id/txtItemDescripcion"
+        app:layout_constraintTop_toBottomOf="@+id/txtItemDescripcion"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/barrierPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="start"
+        app:constraint_referenced_ids="btnComprarItem,txtItemPrecio"/>
+
+    <TextView
+        android:id="@+id/txtItemPrecio"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#F4C16D"
+        android:textStyle="bold"
+        android:layout_marginBottom="2dp"
+
+        android:maxLines="1"
+        app:autoSizeTextType="uniform"
+        app:autoSizeMinTextSize="12sp"
+        app:autoSizeMaxTextSize="16sp"
+        app:autoSizeStepGranularity="1sp"
+
+
+        app:layout_constraintStart_toStartOf="@+id/btnComprarItem"
+        app:layout_constraintEnd_toEndOf="@+id/btnComprarItem"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/btnComprarItem"
+        app:layout_constraintVertical_chainStyle="packed"/>
+
+    <Button
+        android:id="@+id/btnComprarItem"
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        android:text="@string/shop_btn_comprar"
+        android:backgroundTint="#2E7D32"
+        android:textColor="#FFFFFF"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        app:cornerRadius="6dp"
+        android:paddingHorizontal="12dp"
+        android:minHeight="0dp"
+        android:minWidth="80dp"
+
+        android:maxLines="1"
+        app:autoSizeTextType="uniform"
+        app:autoSizeMinTextSize="8sp"
+        app:autoSizeMaxTextSize="12sp"
+        app:autoSizeStepGranularity="1sp"
+
+        app:layout_constraintTop_toBottomOf="@+id/txtItemPrecio"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

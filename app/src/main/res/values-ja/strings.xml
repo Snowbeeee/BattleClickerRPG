@@ -1,0 +1,399 @@
+<resources>
+    // =================
+    // ACTIVITY PORTADA
+    // =================
+    <string name="app_name">Battle Clicker RPG</string>
+    <string name="activity_portada_app_name">BattleClickerRPG</string>
+    <string name="activity_portada_jugar">プレイ</string>
+
+    // =================
+    // ACTIVITY AJUSTES
+    // =================
+    <string name="activity_ajustes_ajustes">設定</string>
+    <string name="activity_ajustes_titulo_audio">オーディオ</string>
+    <string name="activity_ajustes_musica">音楽</string>
+    <string name="activity_ajustes_efectos">効果音</string>
+    <string name="activity_ajustes_titulo_general">全般</string>
+    <string name="activity_ajustes_idioma">言語</string>
+    <string name="activity_ajustes_cerrar_sesion">タイトルへ戻る</string>
+    <string name="activity_ajustes_creditos">クレジット</string>
+    <string name="creditos_creado_por">作成者：</string>
+
+    // =================
+    // ACTIVITY MAIN
+    // =================
+    <string name="activity_main_player_name">HP: %1$d / %2$d</string>
+    <string name="activity_main_mana_name">MP: %1$d / %2$d</string>
+    <string name="game_msg_evaded">回避</string>
+
+    // ======================
+    // ACTIVITY ELEGIR NIVEL
+    // ======================
+    <string name="activity_elegir_nivel_cargando">ワールド読み込み中...</string>
+    <string name="activity_elegir_nivel_nivel">LEVEL %1$d</string>
+    <string name="activity_elegir_nivel_ajustes">設定</string>
+    <string name="activity_elegir_nivel_estadisticas">ステータス</string>
+    <string name="activity_elegir_nivel_inventario">インベントリ</string>
+    <string name="activity_elegir_nivel_tienda">ショップ</string>
+
+    <string name="activity_elegir_nivel_nombre_fase_1">ささやきの森</string>
+    <string name="activity_elegir_nivel_nombre_fase_2">芽吹きの森</string>
+    <string name="activity_elegir_nivel_nombre_fase_3">晴れ霧の森</string>
+    <string name="activity_elegir_nivel_nombre_fase_4">生ける小川の森</string>
+    <string name="activity_elegir_nivel_nombre_fase_5">古代の森</string>
+    <string name="activity_elegir_nivel_nombre_fase_6">深き根の森</string>
+    <string name="activity_elegir_nivel_nombre_fase_7">暗緑の森</string>
+    <string name="activity_elegir_nivel_nombre_fase_8">静寂の森</string>
+    <string name="activity_elegir_nivel_nombre_fase_9">境界の森</string>
+    <string name="activity_elegir_nivel_nombre_fase_10">黄昏の森</string>
+
+    <string name="activity_elegir_nivel_nombre_fase_11">核の洞窟</string>
+    <string name="activity_elegir_nivel_nombre_fase_12">闇の心臓の洞窟</string>
+    <string name="activity_elegir_nivel_nombre_fase_13">影の洞窟</string>
+    <string name="activity_elegir_nivel_nombre_fase_14">砕けた根の洞窟</string>
+    <string name="activity_elegir_nivel_nombre_fase_15">木霊する洞窟</string>
+    <string name="activity_elegir_nivel_nombre_fase_16">水晶の洞窟</string>
+    <string name="activity_elegir_nivel_nombre_fase_17">優しき深淵の洞窟</string>
+    <string name="activity_elegir_nivel_nombre_fase_18">深き洞窟</string>
+    <string name="activity_elegir_nivel_nombre_fase_19">迷い道の洞窟</string>
+    <string name="activity_elegir_nivel_nombre_fase_20">湿った岩の洞窟</string>
+
+    <string name="activity_elegir_nivel_nombre_fase_21">古代王国の廃墟</string>
+    <string name="activity_elegir_nivel_nombre_fase_22">生ける石の廃墟</string>
+    <string name="activity_elegir_nivel_nombre_fase_23">古代人の広間</string>
+    <string name="activity_elegir_nivel_nombre_fase_24">忘却の廃墟</string>
+    <string name="activity_elegir_nivel_nombre_fase_25">埋もれた都市</string>
+    <string name="activity_elegir_nivel_nombre_fase_26">崩れた神殿</string>
+    <string name="activity_elegir_nivel_nombre_fase_27">堕ちた森の廃墟</string>
+    <string name="activity_elegir_nivel_nombre_fase_28">審判の廃墟</string>
+    <string name="activity_elegir_nivel_nombre_fase_29">壊れた玉座の廃墟</string>
+    <string name="activity_elegir_nivel_nombre_fase_30">忘れられた都</string>
+
+    <string name="activity_elegir_nivel_nombre_fase_31">砕かれた火山</string>
+    <string name="activity_elegir_nivel_nombre_fase_32">炎の深淵</string>
+    <string name="activity_elegir_nivel_nombre_fase_33">燃えるクレーター</string>
+    <string name="activity_elegir_nivel_nombre_fase_34">天然の鍛冶場</string>
+    <string name="activity_elegir_nivel_nombre_fase_35">灰の原野</string>
+    <string name="activity_elegir_nivel_nombre_fase_36">マグマの玉座</string>
+    <string name="activity_elegir_nivel_nombre_fase_37">火山丘陵</string>
+    <string name="activity_elegir_nivel_nombre_fase_38">溶岩の道</string>
+    <string name="activity_elegir_nivel_nombre_fase_39">火山の心臓</string>
+    <string name="activity_elegir_nivel_nombre_fase_40">炎の境界</string>
+
+    <string name="activity_elegir_nivel_nombre_fase_41">枯れ果てた地</string>
+    <string name="activity_elegir_nivel_nombre_fase_42">虚無の平原</string>
+    <string name="activity_elegir_nivel_nombre_fase_43">深淵の玉座</string>
+    <string name="activity_elegir_nivel_nombre_fase_44">混沌の要塞</string>
+    <string name="activity_elegir_nivel_nombre_fase_45">破滅の道</string>
+    <string name="activity_elegir_nivel_nombre_fase_46">影の領域</string>
+    <string name="activity_elegir_nivel_nombre_fase_47">暗黒街</string>
+    <string name="activity_elegir_nivel_nombre_fase_48">汚染された聖域</string>
+    <string name="activity_elegir_nivel_nombre_fase_49">終焉の核</string>
+    <string name="activity_elegir_nivel_nombre_fase_50">最後の領域</string>
+
+    // =============================
+    // ACTIVITY SELECCIONAR PARTIDA
+    // =============================
+    <string name="activity_elegir_partida_titulo">セーブデータ選択</string>
+    <string name="activity_elegir_partida_slot_numero">データ %1$d</string>
+    <string name="activity_elegir_partida_info_basica">レベル %1$d | ゴールド %2$d | ステージ %3$d</string>
+    <string name="activity_elegir_partida_info_completada">レベル: %1$d | ゴールド: %2$d | コンプリート！</string>
+    <string name="activity_elegir_partida_hueco_libre">空きスロット</string>
+    <string name="activity_elegir_partida_crear_nueva">+ タップして新規作成</string>
+    <string name="activity_elegir_partida_sin_equipamiento">装備なし</string>
+
+    <string name="activity_elegir_partida_dialogo_titulo">データ削除</string>
+    <string name="activity_elegir_partida_dialogo_mensaje">本当にこのデータを削除しますか？\n全ての進行状況が失われます。</string>
+    <string name="activity_elegir_partida_boton_borrar">削除</string>
+    <string name="activity_elegir_partida_boton_cancelar">キャンセル</string>
+
+    <string name="activity_elegir_partida_equip_name_1">芽吹きの刃</string>
+    <string name="activity_elegir_partida_equip_name_2">樹皮の胸当て</string>
+    <string name="activity_elegir_partida_equip_name_3">探索者のズボン</string>
+    <string name="activity_elegir_partida_equip_name_4">芽吹きの指輪</string>
+    <string name="activity_elegir_partida_equip_name_5">清流の剣</string>
+    <string name="activity_elegir_partida_equip_name_6">暗き森の鎧</string>
+    <string name="activity_elegir_partida_equip_name_7">静寂のすね当て</string>
+    <string name="activity_elegir_partida_equip_name_8">清流の指輪</string>
+    <string name="activity_elegir_partida_equip_name_9">古代の森の刃</string>
+    <string name="activity_elegir_partida_equip_name_10">堕ちた王国のプレート</string>
+    <string name="activity_elegir_partida_equip_name_11">生ける石のズボン</string>
+    <string name="activity_elegir_partida_equip_name_12">忘却の王国の指輪</string>
+    <string name="activity_elegir_partida_equip_name_13">コアメイス</string>
+    <string name="activity_elegir_partida_equip_name_14">審判のプレート</string>
+    <string name="activity_elegir_partida_equip_name_15">壊れた玉座のすね当て</string>
+    <string name="activity_elegir_partida_equip_name_16">コアリング</string>
+    <string name="activity_elegir_partida_equip_name_17">マグマハンマー</string>
+    <string name="activity_elegir_partida_equip_name_18">灼熱の胸当て</string>
+    <string name="activity_elegir_partida_equip_name_19">深淵のズボン</string>
+    <string name="activity_elegir_partida_equip_name_20">炎の紋章</string>
+    <string name="activity_elegir_partida_equip_name_21">カオスエッジ</string>
+    <string name="activity_elegir_partida_equip_name_22">カオスアーマー</string>
+    <string name="activity_elegir_partida_equip_name_23">ヴォイドレギンス</string>
+    <string name="activity_elegir_partida_equip_name_24">混沌の紋章</string>
+    <string name="activity_elegir_partida_equip_name_25">終焉の剣</string>
+    <string name="activity_elegir_partida_equip_name_26">支配の胸当て</string>
+    <string name="activity_elegir_partida_equip_name_27">終焉のすね当て</string>
+    <string name="activity_elegir_partida_equip_name_28">終焉の紋章</string>
+    <string name="activity_elegir_partida_equip_name_29">最終支配の刃</string>
+    <string name="activity_elegir_partida_equip_name_30">最終支配の胸当て</string>
+
+    <string name="activity_elegir_partida_item_name_1">ライフポーション（小）</string>
+    <string name="activity_elegir_partida_item_name_2">ライフポーション（中）</string>
+    <string name="activity_elegir_partida_item_name_3">ライフポーション（大）</string>
+    <string name="activity_elegir_partida_item_name_4">活力のエリクサー</string>
+    <string name="activity_elegir_partida_item_name_5">マナポーション（小）</string>
+    <string name="activity_elegir_partida_item_name_6">マナポーション（中）</string>
+    <string name="activity_elegir_partida_item_name_7">マナポーション（大）</string>
+    <string name="activity_elegir_partida_item_name_8">速度の巻物</string>
+    <string name="activity_elegir_partida_item_name_9">攻撃の巻物</string>
+    <string name="activity_elegir_partida_item_name_10">防御の巻物</string>
+
+
+    <string name="activity_elegir_partida_skill_name_1">ファイアボール</string>
+    <string name="activity_elegir_partida_skill_name_2">毒</string>
+    <string name="activity_elegir_partida_skill_name_3">クリティカル</string>
+    <string name="activity_elegir_partida_skill_name_4">小回復</string>
+
+    <string name="activity_elegir_partida_item_desc_1">HPを300回復する。</string>
+    <string name="activity_elegir_partida_item_desc_2">HPを700回復する。</string>
+    <string name="activity_elegir_partida_item_desc_3">HPを1500回復する。</string>
+    <string name="activity_elegir_partida_item_desc_4">最大HPの30%を回復する。</string>
+    <string name="activity_elegir_partida_item_desc_5">マナを20回復する。</string>
+    <string name="activity_elegir_partida_item_desc_6">マナを40回復する。</string>
+    <string name="activity_elegir_partida_item_desc_7">マナを60回復する。</string>
+    <string name="activity_elegir_partida_item_desc_8">自動攻撃の間隔を30%短縮する。</string>
+    <string name="activity_elegir_partida_item_desc_9">プレイヤーの攻撃力を30%上昇させる。</string>
+    <string name="activity_elegir_partida_item_desc_10">プレイヤーの防御力を30%上昇させる。</string>
+
+    <string name="activity_elegir_partida_skill_desc_1">すべての敵にダメージを与える火の玉を放つ。</string>
+    <string name="activity_elegir_partida_skill_desc_2">毎秒ダメージを与える毒を付与する。</string>
+    <string name="activity_elegir_partida_skill_desc_3">クリティカルヒットの発生率を上昇させる。</string>
+    <string name="activity_elegir_partida_skill_desc_4">プレイヤーのHPを回復する。</string>
+
+
+
+    // =================
+    // POP UP RESULTADO
+    // =================
+    <string name="popup_titulo_victoria">勝利</string>
+    <string name="popup_titulo_derrota">敗北</string>
+    <string name="popup_mensaje_derrota">敗北しました</string>
+    <string name="popup_mensaje_recompensas">+%1$d EXP    +%2$d ゴールド</string>
+    <string name="popup_boton_continuar">続ける</string>
+    <string name="popup_etiqueta_nuevo">NEW</string>
+
+
+    // =================
+    // ACTIVIY SHOP
+    // =================
+    <string name="activity_shop_titulo">ショップ</string>
+    <string name="activity_shop_subtitulo">武器庫を強化</string>
+    <string name="activity_shop_oro">ゴールド: %1$d</string>
+    <string name="activity_shop_volver">戻る</string>
+    <string name="tab_items">アイテム</string>
+    <string name="shop_btn_comprar">購入</string>
+    <string name="shop_item_cantidad">所持数: %1$d</string>
+    <string name="shop_msg_oro_insuficiente">ゴールドが足りません</string>
+    <string name="shop_msg_comprado">購入しました！</string>
+    <string name="moneda_oro_simbolo">G</string>
+
+
+    // =================
+    // ACTIVIY STATS
+    // =================
+    <string name="requiere_nivel_jugador">必要レベル %1$d</string>
+    <string name="stats_titulo">強化</string>
+    <string name="stats_subtitle">キャラクターを強化</string>
+    <string name="stats_seccion_estadisticas">ステータス</string>
+    <string name="tab_stats">ステータス</string>
+    <string name="tab_skills">スキル</string>
+    <string name="tab_passives">パッシブ</string>
+    <string name="prox_coming_soon">近日公開...</string>
+
+    <string name="stats_ataque">攻撃力</string>
+    <string name="stats_defensa">防御力</string>
+    <string name="stats_velocidad">オート攻撃速度</string>
+    <string name="stats_bola_fuego">ファイアボール</string>
+    <string name="stats_veneno">毒</string>
+    <string name="stats_critico">クリティカル</string>
+    <string name="stats_curacion">回復</string>
+    <string name="stats_seccion_habilidades">スキル</string>
+
+    <string name="stats_nivel_valor">Lv %1$d (%2$d)</string>
+    <string name="stats_coste_oro">-%1$d G</string>
+    <string name="stats_max_info">+%1$d Lv / -%2$d G</string>
+    <string name="stats_nivel_max">MAX Lv</string>
+    <string name="stats_bloqueado">ロック</string>
+
+    <string name="btn_reset">リセット</string>
+
+
+    // ====================
+    // ACTIVITY INVENTARIO
+    // ====================
+    <string name="inv_titulo">インベントリ</string>
+    <string name="inv_subtitle">装備を管理</string>
+    <string name="inv_seccion_equipo">装備</string>
+    <string name="inv_seccion_habilidades">スキル</string>
+    <string name="inv_seccion_objetos">アイテム</string>
+    <string name="inv_slot_arma">武器</string>
+    <string name="inv_slot_pechera">鎧</string>
+    <string name="inv_slot_anillo">指輪</string>
+    <string name="inv_slot_pantalon">ズボン</string>
+    <string name="inv_slot_skill_1">スキル1</string>
+    <string name="inv_slot_skill_2">スキル2</string>
+    <string name="inv_slot_item_1">アイテム1</string>
+    <string name="inv_slot_item_2">アイテム2</string>
+    <string name="inv_popup_selecciona">アイテムを選択</string>
+    <string name="inv_popup_subtitle">アイテムをタップして装備します</string>
+
+
+    <string name="eq_filo_del_brote">新芽の刃</string>
+    <string name="eq_coraza_de_corteza">樹皮の胸当て</string>
+    <string name="eq_calzas_del_explorador">斥候のレギンス</string>
+    <string name="eq_anillo_del_brote">新芽の指輪</string>
+    <string name="eq_espada_del_arroyo">小川の剣</string>
+    <string name="eq_armadura_bosque_sombrio">闇の森の鎧</string>
+    <string name="eq_guardapiernas_silencio">静寂のすね当て</string>
+    <string name="eq_anillo_del_arroyo">小川の指輪</string>
+    <string name="eq_hoja_bosque_antiguo">古代の森の刃</string>
+    <string name="eq_peto_reino_caido">堕ちた王国の胸当て</string>
+    <string name="eq_pantalon_piedra_viva">生ける石のズボン</string>
+    <string name="eq_anillo_reino_olvidado">忘れられた王国の指輪</string>
+    <string name="eq_maza_del_nucleo">コアメイス</string>
+    <string name="eq_placas_del_juicio">審判のプレート</string>
+    <string name="eq_grebas_trono_roto">壊れた玉座のグリーブ</string>
+    <string name="eq_anillo_del_nucleo">コアリング</string>
+    <string name="eq_martillo_de_magma">マグマハンマー</string>
+    <string name="eq_coraza_ignea">火成の胸当て</string>
+    <string name="eq_pantalon_del_abismo">深淵のズボン</string>
+    <string name="eq_sello_igneo">火成の印</string>
+    <string name="eq_filo_del_caos">カオスの刃</string>
+    <string name="eq_armadura_del_caos">カオスアーマー</string>
+    <string name="eq_calzas_del_vacio">虚空のレギンス</string>
+    <string name="eq_sello_del_caos">カオスの印</string>
+    <string name="eq_espada_del_fin">終焉の剣</string>
+    <string name="eq_coraza_del_dominio">支配の胸当て</string>
+    <string name="eq_grebas_del_fin">終焉のグリーブ</string>
+    <string name="eq_sello_del_fin">終焉の印</string>
+    <string name="eq_hoja_dominio_final">最終支配の刃</string>
+    <string name="eq_coraza_dominio_final">最終支配の胸当て</string>
+    <string name="eq_grebas_dominio_final">最終支配のグリーブ</string>
+    <string name="eq_sello_dominio_final">最終支配の印</string>
+
+    <string name="item_pocion_vida_menor">ライフポーション（小）</string>
+    <string name="item_pocion_vida_media">ライフポーション（中）</string>
+    <string name="item_pocion_vida_mayor">ライフポーション（大）</string>
+    <string name="item_elixir_vitalidad">活力のエリクサー</string>
+    <string name="item_pocion_mana_menor">マナポーション（小）</string>
+    <string name="item_pocion_mana_media">マナポーション（中）</string>
+    <string name="item_pocion_mana_mayor">マナポーション（大）</string>
+    <string name="item_pergamino_velocidad">速度の巻物</string>
+    <string name="item_pergamino_ataque">攻撃の巻物</string>
+    <string name="item_pergamino_defensa">防御の巻物</string>
+
+    <string name="stat_vida_max">+%1$s 最大HP</string>
+    <string name="stat_mana_max">+%1$s 最大マナ</string>
+    <string name="stat_ataque">+%1$s 攻撃力</string>
+    <string name="stat_defensa">+%1$s 防御力</string>
+    <string name="stat_vel_ataque">+%1$s 攻撃速度</string>
+    <string name="stat_critico">+%1$s%% 会心率</string>
+    <string name="stat_danio_critico">+%1$s%% 会心ダメージ</string>
+    <string name="stat_punteria">+%1$s 命中率</string>
+    <string name="stat_esquiva">+%1$s 回避率</string>
+    <string name="stat_vida_regen">+%1$s HP自動回復</string>
+    <string name="stat_mana_regen">+%1$s マナ自動回復</string>
+
+    <string name="item_attr_valor">威力: %1$s</string>
+    <string name="item_attr_duracion">効果時間: %1$s秒</string>
+
+    <string name="stats_mana">マナ</string>
+    <string name="stats_cooldown">クールダウン</string>
+
+    <string name="skill_bola_de_fuego">火の玉</string>
+    <string name="skill_veneno">毒</string>
+    <string name="skill_golpe_critico">クリティカルヒット</string>
+    <string name="skill_curacion_menor">小回復</string>
+
+    <string name="passive_auto_area">範囲自動攻撃</string>
+    <string name="passive_double_hit">二連撃</string>
+    <string name="passive_cd_reduction">クールダウン短縮</string>
+    <string name="passive_mana_reduction">マナ消費軽減</string>
+    <string name="passive_auto_area_desc">通常攻撃がすべての敵に当たり、%1$d%%の追加ダメージを与える。</string>
+    <string name="passive_double_hit_desc">通常攻撃が%1$d%%の確率で2回攻撃する。</string>
+    <string name="passive_cd_reduction_desc">スキルのクールダウンを%1$d秒短縮する。</string>
+    <string name="passive_mana_reduction_desc">スキルのマナ消費を%1$d%%軽減する。</string>
+    <string name="stat_ataque_desc">プレイヤーの基本ダメージを%1$dポイント増加させる。</string>
+    <string name="stat_defensa_desc">受けるダメージを%1$dポイント減少させる。</string>
+    <string name="stat_velocidad_desc">プレイヤーの自動攻撃の間隔を%1$dミリ秒短縮する。</string>
+    <string name="skill_bola_fuego_desc">すべての敵に%1$dのダメージを与えるファイアボールを放つ。</string>
+    <string name="skill_veneno_desc">毎秒%1$dのダメージを与える毒を付与する。</string>
+    <string name="skill_critico_desc">クリティカル発生率を%1$d%%、3秒間増加させる。</string>
+    <string name="skill_curacion_desc">%1$dポイントの体力を回復する。</string>
+
+
+    // =======================
+    // ACTIVITY FICHA JUGADOR
+    // =======================
+    <string name="ficha_titulo">プレイヤー情報</string>
+    <string name="seccion_nivel_jugador">レベル:</string>
+    <string name="seccion_pasivas">パッシブ</string>
+    <string name="seccion_equipamiento">装備</string>
+    <string name="seccion_habilidades">スキル</string>
+
+    <string name="cabecera_atributo">属性</string>
+    <string name="cabecera_base">基本</string>
+    <string name="cabecera_equipo">装備</string>
+    <string name="cabecera_total">合計</string>
+
+    <string name="estadistica_vida">体力</string>
+    <string name="estadistica_mana">マナ</string>
+    <string name="estadistica_ataque">攻撃力</string>
+    <string name="estadistica_defensa">防御力</string>
+    <string name="estadistica_velocidad">速度</string>
+    <string name="estadistica_critico">会心率</string>
+    <string name="estadistica_dano_critico">会心ダメ</string>
+    <string name="estadistica_punteria">命中率</string>
+    <string name="estadistica_esquiva">回避率</string>
+    <string name="estadistica_reg_vida">HP回復</string>
+    <string name="estadistica_reg_mana">MP回復</string>
+
+    <string name="pasiva_auto_area">自動範囲</string>
+    <string name="pasiva_doble_golpe">ダブルヒット</string>
+    <string name="pasiva_red_cd">CD短縮</string>
+    <string name="pasiva_red_mana">マナ短縮</string>
+
+    <string name="etiqueta_tipo">タイプ</string>
+    <string name="etiqueta_vacio">なし</string>
+    <string name="etiqueta_primaria">メイン</string>
+    <string name="etiqueta_secundaria">サブ</string>
+    <string name="nivel_abreviado">Lv.</string>
+
+
+
+    // =======================
+    // ACTIVITY STATS FINALES
+    // =======================
+    <string name="final_stats_title">冒険の概要</string>
+
+    <string name="final_stats_section_general">全体の統計</string>
+    <string name="final_stats_total_clicks">総クリック数：%1$d</string>
+    <string name="final_stats_total_attempts">挑戦回数：%1$d</string>
+    <string name="final_stats_total_deaths">死亡回数：%1$d</string>
+    <string name="final_stats_play_time">プレイ時間：%1$s</string>
+
+    <string name="final_stats_section_bosses">ボス戦の最速クリアタイム</string>
+    <string name="final_stats_boss_time">ボス フェーズ %1$d：%2$s</string>
+    <string name="final_stats_boss_no_time">ボス フェーズ %1$d：未クリア</string>
+
+    <string name="final_stats_section_items">使用したアイテム</string>
+    <string name="final_stats_section_skills">使用したスキル</string>
+
+    <string name="final_stats_none">なし</string>
+
+    <string name="btn_ver_estadisticas">プレイ結果の概要</string>
+
+    <string name="btn_compartir">共有</string>
+    <string name="share_message_body">Battle Clicker RPGでの私の統計を見てください！\nあなたはこれを超えられますか？</string>
+</resources>

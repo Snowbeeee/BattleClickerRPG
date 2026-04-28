@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F2F5"
+    tools:context=".ui.activities.SeleccionarNivelActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/contenedorSuperior"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_panel_top"
+        android:elevation="8dp"
+        android:paddingBottom="6dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- ZONA CLICABLE (todo menos el engranaje) -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/areaStats"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/separadorAjustes">
+
+            <TextView
+                android:id="@+id/textNivel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="16dp"
+                android:text="NIVEL 10"
+                android:textColor="#37474F"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:includeFontPadding="false"
+                android:background="@drawable/bg_boton_nivel"
+                android:outlineProvider="background"
+                android:paddingHorizontal="15dp"
+                android:paddingVertical="8dp"
+                android:tooltipText="@string/activity_elegir_nivel_estadisticas"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                android:clickable="true"
+                android:focusable="false"
+                android:importantForAccessibility="no"
+                />
+
+            <ProgressBar
+                android:id="@+id/barraExperiencia"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="0dp"
+                android:layout_height="10dp"
+                android:layout_marginTop="4dp"
+                android:layout_marginEnd="10dp"
+                android:progressDrawable="@drawable/bg_barra_exp"
+                android:progress="60"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@id/textNivel"
+                app:layout_constraintTop_toBottomOf="@id/textNivel" />
+
+            <TextView
+                android:id="@+id/lblExp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="EXP"
+                android:textSize="8sp"
+                android:textColor="#9E9E9E"
+                android:layout_marginTop="2dp"
+                app:layout_constraintTop_toBottomOf="@id/barraExperiencia"
+                app:layout_constraintEnd_toEndOf="@id/barraExperiencia"/>
+
+            <LinearLayout
+                android:id="@+id/containerDinero"
+                android:layout_width="120dp"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/bg_panel_bottom"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp"
+                android:layout_marginEnd="16dp"
+                android:elevation="2dp"
+                app:layout_constraintBottom_toBottomOf="@id/textNivel"
+                app:layout_constraintTop_toTopOf="@id/textNivel"
+                app:layout_constraintEnd_toEndOf="parent">
+
+
+
+                <TextView
+                    android:textColor="#FBC02D"
+                    android:textStyle="bold"
+                    android:layout_marginEnd="4dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+
+
+                <TextView
+                    android:id="@+id/textDinero"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="1,250 G"
+                    android:textColor="#FFB74D"
+                    android:textStyle="bold"
+                    android:maxLines="1"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    app:autoSizeTextType="uniform"
+                    app:autoSizeMinTextSize="8sp"
+                    app:autoSizeMaxTextSize="22sp"
+                    app:autoSizeStepGranularity="1sp"/>
+
+
+
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- SEPARADOR VISUAL -->
+        <View
+            android:id="@+id/separadorAjustes"
+            android:layout_width="3dp"
+            android:layout_height="60dp"
+            android:background="#FBC02D"
+            app:layout_constraintEnd_toStartOf="@id/botonAjustes"
+            app:layout_constraintTop_toTopOf="@id/botonAjustes"
+            app:layout_constraintBottom_toBottomOf="@id/botonAjustes" />
+
+
+        <!-- ENGRANAJE (no clicable junto con el resto) -->
+        <ImageButton
+            android:id="@+id/botonAjustes"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_marginEnd="10dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/rueda_ajustes"
+            android:scaleType="centerInside"
+            android:padding="5dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:tooltipText="@string/activity_elegir_nivel_ajustes"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- resto del layout -->
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollContenedor"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:clipToPadding="false"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="0dp"
+            android:paddingBottom="0dp">
+
+            <com.kazukidev.battleclickerrpg.ui.views.MapaCandyView
+                android:id="@+id/mapaNiveles"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <LinearLayout
+        android:id="@+id/barraNavegacion"
+        android:layout_width="match_parent"
+        android:layout_height="95dp"
+        android:layout_margin="24dp"
+        android:orientation="horizontal"
+        android:background="@drawable/bg_barra_gradiente"
+        android:elevation="12dp"
+        android:gravity="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageButton
+            android:id="@+id/botonLibro"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/libro_estadisticas"
+            android:scaleType="fitCenter"
+            android:padding="18dp"
+            android:tooltipText="@string/activity_elegir_nivel_estadisticas"/>
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="40dp"
+            android:background="#FBC02D"/>
+
+        <ImageButton
+            android:id="@+id/botonPechera"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/pechera_inventario"
+            android:scaleType="fitCenter"
+            android:padding="16dp"
+            android:tooltipText="@string/activity_elegir_nivel_inventario"/>
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="40dp"
+            android:background="#FBC02D"/>
+
+        <ImageButton
+            android:id="@+id/botonCarrito"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/carrito_tienda"
+            android:scaleType="fitCenter"
+            android:padding="18dp"
+            android:tooltipText="@string/activity_elegir_nivel_tienda"/>
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/loadingOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#212121"
+        android:elevation="30dp"
+        android:clickable="true"
+        android:focusable="true">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/slimeLoader"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:src="@drawable/slime_spin"
+                android:adjustViewBounds="true"
+
+                app:layout_constraintWidth_percent="0.6"
+                app:layout_constraintHeight_percent="0.6"
+
+                android:maxWidth="420dp"
+                android:maxHeight="420dp"
+                android:minWidth="140dp"
+                android:minHeight="140dp"
+
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <TextView
+                android:id="@+id/textLoading"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+
+                android:text="@string/activity_elegir_nivel_cargando"
+                android:textColor="#FFFFFF"
+                android:alpha="0.85"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:layout_marginTop="14dp"
+
+                android:textSize="30sp"
+
+                app:layout_constraintTop_toBottomOf="@id/slimeLoader"
+                app:layout_constraintStart_toStartOf="@id/slimeLoader"
+                app:layout_constraintEnd_toEndOf="@id/slimeLoader"
+
+                app:autoSizeTextType="uniform"
+                app:autoSizeMinTextSize="10sp"
+                app:autoSizeMaxTextSize="36sp"
+                app:autoSizeStepGranularity="1sp" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </FrameLayout>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

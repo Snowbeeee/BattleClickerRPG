@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="72dp"
+    android:layout_height="72dp"
+    android:layout_rowWeight="1"
+    android:layout_columnWeight="1"
+    android:background="@drawable/bg_action_slot">
+
+    <ImageButton
+        android:id="@+id/btnAction"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+
+        android:padding="8dp"
+        android:scaleType="fitCenter"
+
+        android:adjustViewBounds="true"
+        android:background="@android:color/transparent"
+        android:contentDescription="@null"/>
+
+    <!-- CANTIDAD -->
+    <TextView
+        android:id="@+id/txtCantidad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="x3"
+
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+
+        android:background="@drawable/bg_badge"
+        android:elevation="6dp"
+
+        android:layout_gravity="top|end"
+        android:layout_margin="6dp"/>
+
+    <!-- COOLDOWN -->
+    <ProgressBar
+        android:id="@+id/cdBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:max="100"
+        android:progress="0"
+        android:indeterminate="false"
+        android:progressDrawable="@drawable/cd_overlay"
+        android:visibility="gone"
+        android:alpha="0.85"/>
+</FrameLayout>

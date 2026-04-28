@@ -1,0 +1,399 @@
+<resources>
+    // =================
+    // ACTIVITY PORTADA
+    // =================
+    <string name="app_name">Battle Clicker RPG</string>
+    <string name="activity_portada_app_name">BattleClickerRPG</string>
+    <string name="activity_portada_jugar">Jouer</string>
+
+    // =================
+    // ACTIVITY AJUSTES
+    // =================
+    <string name="activity_ajustes_ajustes">Paramètres</string>
+    <string name="activity_ajustes_titulo_audio">AUDIO</string>
+    <string name="activity_ajustes_musica">Musique</string>
+    <string name="activity_ajustes_efectos">Effets Sonores</string>
+    <string name="activity_ajustes_titulo_general">GÉNÉRAL</string>
+    <string name="activity_ajustes_idioma">Langue</string>
+    <string name="activity_ajustes_cerrar_sesion">Retour au menu</string>
+    <string name="activity_ajustes_creditos">CRÉDITS</string>
+    <string name="creditos_creado_por">Créé par :</string>
+
+    // =================
+    // ACTIVITY MAIN
+    // =================
+    <string name="activity_main_player_name">HP: %1$d / %2$d</string>
+    <string name="activity_main_mana_name">MP: %1$d / %2$d</string>
+    <string name="game_msg_evaded">ESQUIVE</string>
+
+    // ======================
+    // ACTIVITY ELEGIR NIVEL
+    // ======================
+    <string name="activity_elegir_nivel_cargando">Chargement du Monde...</string>
+    <string name="activity_elegir_nivel_nivel">NIVEAU %1$d</string>
+    <string name="activity_elegir_nivel_ajustes">Paramètres</string>
+    <string name="activity_elegir_nivel_estadisticas">Stats</string>
+    <string name="activity_elegir_nivel_inventario">Inventaire</string>
+    <string name="activity_elegir_nivel_tienda">Boutique</string>
+
+    <string name="activity_elegir_nivel_nombre_fase_1">Forêt Murmurante</string>
+    <string name="activity_elegir_nivel_nombre_fase_2">Bois Bourgeonnants</string>
+    <string name="activity_elegir_nivel_nombre_fase_3">Forêt de Brume Claire</string>
+    <string name="activity_elegir_nivel_nombre_fase_4">Forêt du Ruisseau Vivant</string>
+    <string name="activity_elegir_nivel_nombre_fase_5">Forêt Ancienne</string>
+    <string name="activity_elegir_nivel_nombre_fase_6">Bois des Racines Profondes</string>
+    <string name="activity_elegir_nivel_nombre_fase_7">Forêt Sombre</string>
+    <string name="activity_elegir_nivel_nombre_fase_8">Forêt du Silence</string>
+    <string name="activity_elegir_nivel_nombre_fase_9">Forêt du Seuil</string>
+    <string name="activity_elegir_nivel_nombre_fase_10">Bois du Crépuscule</string>
+
+    <string name="activity_elegir_nivel_nombre_fase_11">Grotte du Noyau</string>
+    <string name="activity_elegir_nivel_nombre_fase_12">Grotte du Cœur Sombre</string>
+    <string name="activity_elegir_nivel_nombre_fase_13">Grotte des Ombres</string>
+    <string name="activity_elegir_nivel_nombre_fase_14">Grotte des Racines Brisées</string>
+    <string name="activity_elegir_nivel_nombre_fase_15">Grotte des Échos</string>
+    <string name="activity_elegir_nivel_nombre_fase_16">Grotte de Cristal</string>
+    <string name="activity_elegir_nivel_nombre_fase_17">Grotte de l\'Abîme Doux</string>
+    <string name="activity_elegir_nivel_nombre_fase_18">Grotte Profonde</string>
+    <string name="activity_elegir_nivel_nombre_fase_19">Grotte du Sentier Perdu</string>
+    <string name="activity_elegir_nivel_nombre_fase_20">Grotte de Pierre Humide</string>
+
+    <string name="activity_elegir_nivel_nombre_fase_21">Ruines de l\'Ancien Royaume</string>
+    <string name="activity_elegir_nivel_nombre_fase_22">Ruines de Pierre Vivante</string>
+    <string name="activity_elegir_nivel_nombre_fase_23">Salle des Anciens</string>
+    <string name="activity_elegir_nivel_nombre_fase_24">Ruines de l\'Oubli</string>
+    <string name="activity_elegir_nivel_nombre_fase_25">Cité Enfouie</string>
+    <string name="activity_elegir_nivel_nombre_fase_26">Temple Effondré</string>
+    <string name="activity_elegir_nivel_nombre_fase_27">Ruines de la Forêt Déchue</string>
+    <string name="activity_elegir_nivel_nombre_fase_28">Ruines du Jugement</string>
+    <string name="activity_elegir_nivel_nombre_fase_29">Ruines du Trône Brisé</string>
+    <string name="activity_elegir_nivel_nombre_fase_30">Capitale Oubliée</string>
+
+    <string name="activity_elegir_nivel_nombre_fase_31">Volcan Fragmenté</string>
+    <string name="activity_elegir_nivel_nombre_fase_32">Abîme Igné</string>
+    <string name="activity_elegir_nivel_nombre_fase_33">Cratère Ardent</string>
+    <string name="activity_elegir_nivel_nombre_fase_34">Forge Naturelle</string>
+    <string name="activity_elegir_nivel_nombre_fase_35">Champs de Cendres</string>
+    <string name="activity_elegir_nivel_nombre_fase_36">Trône de Magma</string>
+    <string name="activity_elegir_nivel_nombre_fase_37">Collines Volcaniques</string>
+    <string name="activity_elegir_nivel_nombre_fase_38">Sentier de Lave</string>
+    <string name="activity_elegir_nivel_nombre_fase_39">Cœur du Volcan</string>
+    <string name="activity_elegir_nivel_nombre_fase_40">Seuil du Feu</string>
+
+    <string name="activity_elegir_nivel_nombre_fase_41">Terres Flétries</string>
+    <string name="activity_elegir_nivel_nombre_fase_42">Plaines du Vide</string>
+    <string name="activity_elegir_nivel_nombre_fase_43">Trône de l\'Abîme</string>
+    <string name="activity_elegir_nivel_nombre_fase_44">Forteresse du Chaos</string>
+    <string name="activity_elegir_nivel_nombre_fase_45">Chemin de la Perdition</string>
+    <string name="activity_elegir_nivel_nombre_fase_46">Royaume des Ombres</string>
+    <string name="activity_elegir_nivel_nombre_fase_47">Cité Obscure</string>
+    <string name="activity_elegir_nivel_nombre_fase_48">Sanctuaire Corrompu</string>
+    <string name="activity_elegir_nivel_nombre_fase_49">Noyau de la Fin</string>
+    <string name="activity_elegir_nivel_nombre_fase_50">Domaine Final</string>
+
+    // =============================
+    // ACTIVITY SELECCIONAR PARTIDA
+    // =============================
+    <string name="activity_elegir_partida_titulo">Choisir la Sauvegarde</string>
+    <string name="activity_elegir_partida_slot_numero">Emplacement %1$d</string>
+    <string name="activity_elegir_partida_info_basica">Niveau %1$d | Or %2$d | Étape %3$d</string>
+    <string name="activity_elegir_partida_info_completada">Niveau : %1$d | Or : %2$d | TERMINÉ !</string>
+    <string name="activity_elegir_partida_hueco_libre">Emplacement vide</string>
+    <string name="activity_elegir_partida_crear_nueva">+ Appuyer pour créer une partie</string>
+    <string name="activity_elegir_partida_sin_equipamiento">Aucun équipement</string>
+
+    <string name="activity_elegir_partida_dialogo_titulo">Supprimer la partie</string>
+    <string name="activity_elegir_partida_dialogo_mensaje">Voulez-vous vraiment supprimer cette sauvegarde ?\nToute progression sera perdue.</string>
+    <string name="activity_elegir_partida_boton_borrar">Supprimer</string>
+    <string name="activity_elegir_partida_boton_cancelar">Annuler</string>
+
+    <string name="activity_elegir_partida_equip_name_1">Lame du Bourgeon</string>
+    <string name="activity_elegir_partida_equip_name_2">Cuirasse d\'Écorce</string>
+    <string name="activity_elegir_partida_equip_name_3">Jambières d\'Éclaireur</string>
+    <string name="activity_elegir_partida_equip_name_4">Anneau du Bourgeon</string>
+    <string name="activity_elegir_partida_equip_name_5">Épée du Ruisseau</string>
+    <string name="activity_elegir_partida_equip_name_6">Armure de la Forêt Sombre</string>
+    <string name="activity_elegir_partida_equip_name_7">Grèves du Silence</string>
+    <string name="activity_elegir_partida_equip_name_8">Anneau du Ruisseau</string>
+    <string name="activity_elegir_partida_equip_name_9">Lame de la Forêt Ancienne</string>
+    <string name="activity_elegir_partida_equip_name_10">Plastron du Royaume Déchu</string>
+    <string name="activity_elegir_partida_equip_name_11">Pantalon de Pierre Vivante</string>
+    <string name="activity_elegir_partida_equip_name_12">Anneau du Royaume Oublié</string>
+    <string name="activity_elegir_partida_equip_name_13">Masse du Noyau</string>
+    <string name="activity_elegir_partida_equip_name_14">Plaques du Jugement</string>
+    <string name="activity_elegir_partida_equip_name_15">Grèves du Trône Brisé</string>
+    <string name="activity_elegir_partida_equip_name_16">Anneau du Noyau</string>
+    <string name="activity_elegir_partida_equip_name_17">Marteau de Magma</string>
+    <string name="activity_elegir_partida_equip_name_18">Cuirasse Ignée</string>
+    <string name="activity_elegir_partida_equip_name_19">Pantalon de l\'Abîme</string>
+    <string name="activity_elegir_partida_equip_name_20">Sceau Igné</string>
+    <string name="activity_elegir_partida_equip_name_21">Tranchant du Chaos</string>
+    <string name="activity_elegir_partida_equip_name_22">Armure du Chaos</string>
+    <string name="activity_elegir_partida_equip_name_23">Jambières du Vide</string>
+    <string name="activity_elegir_partida_equip_name_24">Sceau du Chaos</string>
+    <string name="activity_elegir_partida_equip_name_25">Épée de la Fin</string>
+    <string name="activity_elegir_partida_equip_name_26">Cuirasse du Domaine</string>
+    <string name="activity_elegir_partida_equip_name_27">Grèves de la Fin</string>
+    <string name="activity_elegir_partida_equip_name_28">Sceau de la Fin</string>
+    <string name="activity_elegir_partida_equip_name_29">Lame du Domaine Final</string>
+    <string name="activity_elegir_partida_equip_name_30">Cuirasse du Domaine Final</string>
+
+    <string name="activity_elegir_partida_item_name_1">Potion de Vie Mineure</string>
+    <string name="activity_elegir_partida_item_name_2">Potion de Vie Moyenne</string>
+    <string name="activity_elegir_partida_item_name_3">Potion de Vie Majeure</string>
+    <string name="activity_elegir_partida_item_name_4">Élixir de Vitalité</string>
+    <string name="activity_elegir_partida_item_name_5">Potion de Mana Mineure</string>
+    <string name="activity_elegir_partida_item_name_6">Potion de Mana Moyenne</string>
+    <string name="activity_elegir_partida_item_name_7">Potion de Mana Majeure</string>
+    <string name="activity_elegir_partida_item_name_8">Parchemin de Vitesse</string>
+    <string name="activity_elegir_partida_item_name_9">Parchemin d\'Attaque</string>
+    <string name="activity_elegir_partida_item_name_10">Parchemin de Défense</string>
+
+
+    <string name="activity_elegir_partida_skill_name_1">Boule de Feu</string>
+    <string name="activity_elegir_partida_skill_name_2">Poison</string>
+    <string name="activity_elegir_partida_skill_name_3">Coup Critique</string>
+    <string name="activity_elegir_partida_skill_name_4">Soin Mineur</string>
+
+    <string name="activity_elegir_partida_item_desc_1">Restaure 300 points de vie.</string>
+    <string name="activity_elegir_partida_item_desc_2">Restaure 700 points de vie.</string>
+    <string name="activity_elegir_partida_item_desc_3">Restaure 1500 points de vie.</string>
+    <string name="activity_elegir_partida_item_desc_4">Restaure 30% de la vie.</string>
+    <string name="activity_elegir_partida_item_desc_5">Restaure 20 points de mana.</string>
+    <string name="activity_elegir_partida_item_desc_6">Restaure 40 points de mana.</string>
+    <string name="activity_elegir_partida_item_desc_7">Restaure 60 points de mana.</string>
+    <string name="activity_elegir_partida_item_desc_8">Réduit le temps entre les attaques automatiques de 30%.</string>
+    <string name="activity_elegir_partida_item_desc_9">Augmente les dégâts d attaque du joueur de 30%.</string>
+    <string name="activity_elegir_partida_item_desc_10">Augmente la défense du joueur de 30%.</string>
+
+    <string name="activity_elegir_partida_skill_desc_1">Lance une boule de feu qui inflige des dégâts à tous les ennemis.</string>
+    <string name="activity_elegir_partida_skill_desc_2">Applique un poison qui inflige des dégâts par seconde.</string>
+    <string name="activity_elegir_partida_skill_desc_3">Augmente les chances d infliger un coup critique.</string>
+    <string name="activity_elegir_partida_skill_desc_4">Restaure la vie du joueur.</string>
+
+
+
+    // =================
+    // POP UP RESULTADO
+    // =================
+    <string name="popup_titulo_victoria">VICTORIA</string>
+    <string name="popup_titulo_derrota">DERROTA</string>
+    <string name="popup_mensaje_derrota">Has sido derrotado</string>
+    <string name="popup_mensaje_recompensas">+%1$d EXP    +%2$d Oro</string>
+    <string name="popup_boton_continuar">Continuar</string>
+    <string name="popup_etiqueta_nuevo">NUEVO</string>
+
+
+    // =================
+    // ACTIVITY SHOP
+    // =================
+    <string name="activity_shop_titulo">BOUTIQUE</string>
+    <string name="activity_shop_subtitulo">Améliorez votre arsenal</string>
+    <string name="activity_shop_oro">Or : %1$d</string>
+    <string name="activity_shop_volver">Retour</string>
+    <string name="tab_items">Objets</string>
+    <string name="shop_btn_comprar">Acheter</string>
+    <string name="shop_item_cantidad">Possédé : %1$d</string>
+    <string name="shop_msg_oro_insuficiente">Or insuffisant</string>
+    <string name="shop_msg_comprado">Acheté !</string>
+    <string name="moneda_oro_simbolo">Or</string>
+
+
+    // =================
+    // ACTIVITY STATS
+    // =================
+    <string name="requiere_nivel_jugador">Niveau requis : %1$d</string>
+    <string name="stats_titulo">Améliorations</string>
+    <string name="stats_subtitle">Améliorez votre personnage</string>
+    <string name="stats_seccion_estadisticas">Statistiques</string>
+    <string name="tab_stats">Stats</string>
+    <string name="tab_skills">Compétences</string>
+    <string name="tab_passives">Passifs</string>
+    <string name="prox_coming_soon">Bientôt disponible...</string>
+
+    <string name="stats_ataque">Attaque</string>
+    <string name="stats_defensa">Défense</string>
+    <string name="stats_velocidad">Vitesse d\'attaque auto</string>
+    <string name="stats_bola_fuego">Boule de Feu</string>
+    <string name="stats_veneno">Poison</string>
+    <string name="stats_critico">Coup Critique</string>
+    <string name="stats_curacion">Soin</string>
+    <string name="stats_seccion_habilidades">Compétences</string>
+
+    <string name="stats_nivel_valor">Niveau %1$d (%2$d)</string>
+    <string name="stats_coste_oro">-%1$d Or</string>
+    <string name="stats_max_info">+%1$d Niv / -%2$d Or</string>
+    <string name="stats_nivel_max">NIVEAU MAX</string>
+    <string name="stats_bloqueado">Verrouillé</string>
+
+    <string name="btn_reset">Réinit.</string>
+
+
+
+    // ====================
+    // ACTIVITY INVENTARIO
+    // ====================
+    <string name="inv_titulo">Inventaire</string>
+    <string name="inv_subtitle">Gérez votre équipement</string>
+    <string name="inv_seccion_equipo">Équipement</string>
+    <string name="inv_seccion_habilidades">Compétences</string>
+    <string name="inv_seccion_objetos">Objets</string>
+    <string name="inv_slot_arma">Arme</string>
+    <string name="inv_slot_pechera">Plastron</string>
+    <string name="inv_slot_anillo">Anneau</string>
+    <string name="inv_slot_pantalon">Pantalon</string>
+    <string name="inv_slot_skill_1">Compétence 1</string>
+    <string name="inv_slot_skill_2">Compétence 2</string>
+    <string name="inv_slot_item_1">Objet 1</string>
+    <string name="inv_slot_item_2">Objet 2</string>
+    <string name="inv_popup_selecciona">Sélectionnez un objet</string>
+    <string name="inv_popup_subtitle">Touchez un objet pour l\'équiper</string>
+
+
+    <string name="eq_filo_del_brote">Lame du Bourgeon</string>
+    <string name="eq_coraza_de_corteza">Cuirasse d\'Écorce</string>
+    <string name="eq_calzas_del_explorador">Jambières d\'Éclaireur</string>
+    <string name="eq_anillo_del_brote">Anneau du Bourgeon</string>
+    <string name="eq_espada_del_arroyo">Épée du Ruisseau</string>
+    <string name="eq_armadura_bosque_sombrio">Armure de la Forêt Sombre</string>
+    <string name="eq_guardapiernas_silencio">Grèves du Silence</string>
+    <string name="eq_anillo_del_arroyo">Anneau du Ruisseau</string>
+    <string name="eq_hoja_bosque_antiguo">Lame de la Forêt Ancienne</string>
+    <string name="eq_peto_reino_caido">Plastron du Royaume Déchu</string>
+    <string name="eq_pantalon_piedra_viva">Pantalon de Pierre Vivante</string>
+    <string name="eq_anillo_reino_olvidado">Anneau du Royaume Oublié</string>
+    <string name="eq_maza_del_nucleo">Masse du Noyau</string>
+    <string name="eq_placas_del_juicio">Plaques du Jugement</string>
+    <string name="eq_grebas_trono_roto">Grèves du Trône Brisé</string>
+    <string name="eq_anillo_del_nucleo">Anneau du Noyau</string>
+    <string name="eq_martillo_de_magma">Marteau de Magma</string>
+    <string name="eq_coraza_ignea">Cuirasse Ignée</string>
+    <string name="eq_pantalon_del_abismo">Pantalon des Abysses</string>
+    <string name="eq_sello_igneo">Sceau Igné</string>
+    <string name="eq_filo_del_caos">Lame du Chaos</string>
+    <string name="eq_armadura_del_caos">Armure du Chaos</string>
+    <string name="eq_calzas_del_vacio">Jambières du Vide</string>
+    <string name="eq_sello_del_caos">Sceau du Chaos</string>
+    <string name="eq_espada_del_fin">Épée de la Fin</string>
+    <string name="eq_coraza_del_dominio">Cuirasse de la Domination</string>
+    <string name="eq_grebas_del_fin">Grèves de la Fin</string>
+    <string name="eq_sello_del_fin">Sceau de la Fin</string>
+    <string name="eq_hoja_dominio_final">Lame de la Domination Finale</string>
+    <string name="eq_coraza_dominio_final">Cuirasse de la Domination Finale</string>
+    <string name="eq_grebas_dominio_final">Grèves de la Domination Finale</string>
+    <string name="eq_sello_dominio_final">Sceau de la Domination Finale</string>
+
+    <string name="item_pocion_vida_menor">Potion de Vie Mineure</string>
+    <string name="item_pocion_vida_media">Potion de Vie Moyenne</string>
+    <string name="item_pocion_vida_mayor">Potion de Vie Majeure</string>
+    <string name="item_elixir_vitalidad">Élixir de Vitalité</string>
+    <string name="item_pocion_mana_menor">Potion de Mana Mineure</string>
+    <string name="item_pocion_mana_media">Potion de Mana Moyenne</string>
+    <string name="item_pocion_mana_mayor">Potion de Mana Majeure</string>
+    <string name="item_pergamino_velocidad">Parchemin de Vitesse</string>
+    <string name="item_pergamino_ataque">Parchemin d\'Attaque</string>
+    <string name="item_pergamino_defensa">Parchemin de Défense</string>
+
+    <string name="stat_vida_max">+%1$s PV Max</string>
+    <string name="stat_mana_max">+%1$s Mana Max</string>
+    <string name="stat_ataque">+%1$s Attaque</string>
+    <string name="stat_defensa">+%1$s Défense</string>
+    <string name="stat_vel_ataque">+%1$s Vit. d\'Attaque</string>
+    <string name="stat_critico">+%1$s%% Taux Crit.</string>
+    <string name="stat_danio_critico">+%1$s%% Dégâts Crit.</string>
+    <string name="stat_punteria">+%1$s Précision</string>
+    <string name="stat_esquiva">+%1$s Esquive</string>
+    <string name="stat_vida_regen">+%1$s Régén. PV</string>
+    <string name="stat_mana_regen">+%1$s Régén. Mana</string>
+
+    <string name="item_attr_valor">Puissance : %1$s</string>
+    <string name="item_attr_duracion">Durée : %1$ss</string>
+
+    <string name="stats_mana">Mana</string>
+    <string name="stats_cooldown">Recharge</string>
+
+    <string name="skill_bola_de_fuego">Boule de feu</string>
+    <string name="skill_veneno">Poison</string>
+    <string name="skill_golpe_critico">Coup critique</string>
+    <string name="skill_curacion_menor">Soin mineur</string>
+
+    <string name="passive_auto_area">Attaque automatique de zone</string>
+    <string name="passive_double_hit">Coup double</string>
+    <string name="passive_cd_reduction">Réduction du temps de recharge</string>
+    <string name="passive_mana_reduction">Réduction du coût en mana</string>
+    <string name="passive_auto_area_desc">Les attaques automatiques touchent tous les ennemis et infligent %1$d%% de dégâts supplémentaires.</string>
+    <string name="passive_double_hit_desc">Les attaques automatiques ont %1$d%% de chances de frapper deux fois.</string>
+    <string name="passive_cd_reduction_desc">Réduit le temps de recharge des compétences de %1$d s.</string>
+    <string name="passive_mana_reduction_desc">Réduit le coût en mana des compétences de %1$d%%.</string>
+    <string name="stat_ataque_desc">Augmente les dégâts de base du joueur de %1$d points.</string>
+    <string name="stat_defensa_desc">Réduit les dégâts subis de %1$d points.</string>
+    <string name="stat_velocidad_desc">Réduit le temps entre les attaques automatiques du joueur de %1$d ms.</string>
+    <string name="skill_bola_fuego_desc">Lance une boule de feu qui inflige %1$d dégâts à tous les ennemis.</string>
+    <string name="skill_veneno_desc">Applique un poison qui inflige %1$d dégâts par seconde.</string>
+    <string name="skill_critico_desc">Augmente les chances de coup critique de %1$d%% pendant 3 secondes.</string>
+    <string name="skill_curacion_desc">Restaure %1$d points de vie.</string>
+
+    // =======================
+    // ACTIVITY FICHA JUGADOR
+    // =======================
+    <string name="ficha_titulo">FICHE DU JOUEUR</string>
+    <string name="seccion_nivel_jugador">NIVEAU JOUEUR :</string>
+    <string name="seccion_pasivas">PASSIFS</string>
+    <string name="seccion_equipamiento">ÉQUIPEMENT</string>
+    <string name="seccion_habilidades">COMPÉTENCES</string>
+
+    <string name="cabecera_atributo">ATTRIBUT</string>
+    <string name="cabecera_base">BASE</string>
+    <string name="cabecera_equipo">ÉQUIP.</string>
+    <string name="cabecera_total">TOTAL</string>
+
+    <string name="estadistica_vida">Santé</string>
+    <string name="estadistica_mana">Mana</string>
+    <string name="estadistica_ataque">Attaque</string>
+    <string name="estadistica_defensa">Défense</string>
+    <string name="estadistica_velocidad">Vitesse</string>
+    <string name="estadistica_critico">Critique</string>
+    <string name="estadistica_dano_critico">Dégâts Crit.</string>
+    <string name="estadistica_punteria">Précision</string>
+    <string name="estadistica_esquiva">Esquive</string>
+    <string name="estadistica_reg_vida">Régén. PV</string>
+    <string name="estadistica_reg_mana">Régén. PM</string>
+
+    <string name="pasiva_auto_area">Zone Auto</string>
+    <string name="pasiva_doble_golpe">Double Coup</string>
+    <string name="pasiva_red_cd">Réduc. CD</string>
+    <string name="pasiva_red_mana">Réduc. Mana</string>
+
+    <string name="etiqueta_tipo">TYPE</string>
+    <string name="etiqueta_vacio">Vide</string>
+    <string name="etiqueta_primaria">PRIMAIRE</string>
+    <string name="etiqueta_secundaria">SECONDAIRE</string>
+    <string name="nivel_abreviado">Niv.</string>
+
+
+
+    // =======================
+    // ACTIVITY STATS FINALES
+    // =======================
+    <string name="final_stats_title">Résumé de l’aventure</string>
+
+    <string name="final_stats_section_general">Statistiques générales</string>
+    <string name="final_stats_total_clicks">Clics totaux : %1$d</string>
+    <string name="final_stats_total_attempts">Tentatives effectuées : %1$d</string>
+    <string name="final_stats_total_deaths">Morts subies : %1$d</string>
+    <string name="final_stats_play_time">Temps de jeu : %1$s</string>
+
+    <string name="final_stats_section_bosses">Meilleurs temps contre les boss</string>
+    <string name="final_stats_boss_time">Phase du boss %1$d : %2$s</string>
+    <string name="final_stats_boss_no_time">Phase du boss %1$d : Non terminé</string>
+
+    <string name="final_stats_section_items">Objets utilisés</string>
+    <string name="final_stats_section_skills">Compétences utilisées</string>
+
+    <string name="final_stats_none">Aucun</string>
+
+    <string name="btn_ver_estadisticas">Résumé de la partie</string>
+
+    <string name="btn_compartir">Partager</string>
+    <string name="share_message_body">Regardez mes stats dans Battle Clicker RPG !\nSerez-vous capable de les battre ?</string>
+</resources>

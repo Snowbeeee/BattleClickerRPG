@@ -1,0 +1,397 @@
+<resources>
+    // =================
+    // ACTIVITY PORTADA
+    // =================
+    <string name="app_name">Battle Clicker RPG</string>
+    <string name="activity_portada_app_name">BattleClickerRPG</string>
+    <string name="activity_portada_jugar">Spielen</string>
+
+    // =================
+    // ACTIVITY AJUSTES
+    // =================
+    <string name="activity_ajustes_ajustes">Einstellungen</string>
+    <string name="activity_ajustes_titulo_audio">AUDIO</string>
+    <string name="activity_ajustes_musica">Musik</string>
+    <string name="activity_ajustes_efectos">Soundeffekte</string>
+    <string name="activity_ajustes_titulo_general">ALLGEMEIN</string>
+    <string name="activity_ajustes_idioma">Sprache</string>
+    <string name="activity_ajustes_cerrar_sesion">Zurück zum Menü</string>
+    <string name="activity_ajustes_creditos">CREDITS</string>
+    <string name="creditos_creado_por">Erstellt von:</string>
+
+    // =================
+    // ACTIVITY MAIN
+    // =================
+    <string name="activity_main_player_name">HP: %1$d / %2$d</string>
+    <string name="activity_main_mana_name">MP: %1$d / %2$d</string>
+    <string name="game_msg_evaded">AUSGEWICHEN</string>
+
+    // ======================
+    // ACTIVITY ELEGIR NIVEL
+    // ======================
+    <string name="activity_elegir_nivel_cargando">Lade Welt...</string>
+    <string name="activity_elegir_nivel_nivel">LEVEL %1$d</string>
+    <string name="activity_elegir_nivel_ajustes">Einstellungen</string>
+    <string name="activity_elegir_nivel_estadisticas">Statistiken</string>
+    <string name="activity_elegir_nivel_inventario">Inventar</string>
+    <string name="activity_elegir_nivel_tienda">Laden</string>
+
+    <string name="activity_elegir_nivel_nombre_fase_1">Flüsternder Wald</string>
+    <string name="activity_elegir_nivel_nombre_fase_2">Knospenwald</string>
+    <string name="activity_elegir_nivel_nombre_fase_3">Klarnebelwald</string>
+    <string name="activity_elegir_nivel_nombre_fase_4">Wald des lebendigen Bachs</string>
+    <string name="activity_elegir_nivel_nombre_fase_5">Uralter Wald</string>
+    <string name="activity_elegir_nivel_nombre_fase_6">Tiefwurzelwald</string>
+    <string name="activity_elegir_nivel_nombre_fase_7">Schattengrüner Wald</string>
+    <string name="activity_elegir_nivel_nombre_fase_8">Wald der Stille</string>
+    <string name="activity_elegir_nivel_nombre_fase_9">Schwellenwald</string>
+    <string name="activity_elegir_nivel_nombre_fase_10">Dämmerwald</string>
+
+    <string name="activity_elegir_nivel_nombre_fase_11">Kernhöhle</string>
+    <string name="activity_elegir_nivel_nombre_fase_12">Höhle des dunklen Herzens</string>
+    <string name="activity_elegir_nivel_nombre_fase_13">Schattenhöhle</string>
+    <string name="activity_elegir_nivel_nombre_fase_14">Höhle der gebrochenen Wurzeln</string>
+    <string name="activity_elegir_nivel_nombre_fase_15">Höhle des Echos</string>
+    <string name="activity_elegir_nivel_nombre_fase_16">Kristallhöhle</string>
+    <string name="activity_elegir_nivel_nombre_fase_17">Höhle des sanften Abgrunds</string>
+    <string name="activity_elegir_nivel_nombre_fase_18">Tiefe Höhle</string>
+    <string name="activity_elegir_nivel_nombre_fase_19">Höhle des verlorenen Pfads</string>
+    <string name="activity_elegir_nivel_nombre_fase_20">Feuchte Steinhöhle</string>
+
+    <string name="activity_elegir_nivel_nombre_fase_21">Ruinen des alten Königreichs</string>
+    <string name="activity_elegir_nivel_nombre_fase_22">Ruinen des lebenden Steins</string>
+    <string name="activity_elegir_nivel_nombre_fase_23">Halle der Ältesten</string>
+    <string name="activity_elegir_nivel_nombre_fase_24">Ruinen des Vergessens</string>
+    <string name="activity_elegir_nivel_nombre_fase_25">Begrabene Stadt</string>
+    <string name="activity_elegir_nivel_nombre_fase_26">Zerfallener Tempel</string>
+    <string name="activity_elegir_nivel_nombre_fase_27">Ruinen des gefallenen Waldes</string>
+    <string name="activity_elegir_nivel_nombre_fase_28">Ruinen des Urteils</string>
+    <string name="activity_elegir_nivel_nombre_fase_29">Ruinen des gebrochenen Throns</string>
+    <string name="activity_elegir_nivel_nombre_fase_30">Vergessene Hauptstadt</string>
+
+    <string name="activity_elegir_nivel_nombre_fase_31">Zersplitterter Vulkan</string>
+    <string name="activity_elegir_nivel_nombre_fase_32">Feuriger Abgrund</string>
+    <string name="activity_elegir_nivel_nombre_fase_33">Brennender Krater</string>
+    <string name="activity_elegir_nivel_nombre_fase_34">Natürliche Schmiede</string>
+    <string name="activity_elegir_nivel_nombre_fase_35">Aschenfelder</string>
+    <string name="activity_elegir_nivel_nombre_fase_36">Magmathron</string>
+    <string name="activity_elegir_nivel_nombre_fase_37">Vulkanhügel</string>
+    <string name="activity_elegir_nivel_nombre_fase_38">Lavapfad</string>
+    <string name="activity_elegir_nivel_nombre_fase_39">Herz des Vulkans</string>
+    <string name="activity_elegir_nivel_nombre_fase_40">Schwelle des Feuers</string>
+
+    <string name="activity_elegir_nivel_nombre_fase_41">Verdorrtes Land</string>
+    <string name="activity_elegir_nivel_nombre_fase_42">Ebenen der Leere</string>
+    <string name="activity_elegir_nivel_nombre_fase_43">Thron des Abgrunds</string>
+    <string name="activity_elegir_nivel_nombre_fase_44">Festung des Chaos</string>
+    <string name="activity_elegir_nivel_nombre_fase_45">Pfad des Verderbens</string>
+    <string name="activity_elegir_nivel_nombre_fase_46">Schattenreich</string>
+    <string name="activity_elegir_nivel_nombre_fase_47">Dunkle Stadt</string>
+    <string name="activity_elegir_nivel_nombre_fase_48">Verdorbenes Heiligtum</string>
+    <string name="activity_elegir_nivel_nombre_fase_49">Kern des Endes</string>
+    <string name="activity_elegir_nivel_nombre_fase_50">Endgültige Domäne</string>
+
+    // =============================
+    // ACTIVITY SELECCIONAR PARTIDA
+    // =============================
+    <string name="activity_elegir_partida_titulo">Spielstand wählen</string>
+    <string name="activity_elegir_partida_slot_numero">Slot %1$d</string>
+    <string name="activity_elegir_partida_info_basica">Level %1$d | Gold %2$d | Stufe %3$d</string>
+    <string name="activity_elegir_partida_info_completada">Level: %1$d | Gold: %2$d | ABGESCHLOSSEN!</string>
+    <string name="activity_elegir_partida_hueco_libre">Leerer Platz</string>
+    <string name="activity_elegir_partida_crear_nueva">+ Tippen für neues Spiel</string>
+    <string name="activity_elegir_partida_sin_equipamiento">Keine Ausrüstung</string>
+
+    <string name="activity_elegir_partida_dialogo_titulo">Spielstand löschen</string>
+    <string name="activity_elegir_partida_dialogo_mensaje">Möchtest du diesen Spielstand wirklich löschen?\nDer gesamte Fortschritt geht verloren.</string>
+    <string name="activity_elegir_partida_boton_borrar">Löschen</string>
+    <string name="activity_elegir_partida_boton_cancelar">Abbrechen</string>
+
+    <string name="activity_elegir_partida_equip_name_1">Sprossenklinge</string>
+    <string name="activity_elegir_partida_equip_name_2">Rindenpanzer</string>
+    <string name="activity_elegir_partida_equip_name_3">Späher-Beinlinge</string>
+    <string name="activity_elegir_partida_equip_name_4">Sprossenring</string>
+    <string name="activity_elegir_partida_equip_name_5">Bachschwert</string>
+    <string name="activity_elegir_partida_equip_name_6">Schattenwaldrüstung</string>
+    <string name="activity_elegir_partida_equip_name_7">Beinschützer der Stille</string>
+    <string name="activity_elegir_partida_equip_name_8">Bachring</string>
+    <string name="activity_elegir_partida_equip_name_9">Klinge des Uralten Waldes</string>
+    <string name="activity_elegir_partida_equip_name_10">Brustplatte des gefallenen Königreichs</string>
+    <string name="activity_elegir_partida_equip_name_11">Hose aus lebendem Stein</string>
+    <string name="activity_elegir_partida_equip_name_12">Ring des vergessenen Reiches</string>
+    <string name="activity_elegir_partida_equip_name_13">Kernstreitkolben</string>
+    <string name="activity_elegir_partida_equip_name_14">Urteilsplatten</string>
+    <string name="activity_elegir_partida_equip_name_15">Beinschienen des gebrochenen Throns</string>
+    <string name="activity_elegir_partida_equip_name_16">Kernring</string>
+    <string name="activity_elegir_partida_equip_name_17">Magmahammer</string>
+    <string name="activity_elegir_partida_equip_name_18">Feuerpanzer</string>
+    <string name="activity_elegir_partida_equip_name_19">Abgrundhose</string>
+    <string name="activity_elegir_partida_equip_name_20">Feuersiegel</string>
+    <string name="activity_elegir_partida_equip_name_21">Chaosklinge</string>
+    <string name="activity_elegir_partida_equip_name_22">Chaosrüstung</string>
+    <string name="activity_elegir_partida_equip_name_23">Leere-Beinlinge</string>
+    <string name="activity_elegir_partida_equip_name_24">Chaossiegel</string>
+    <string name="activity_elegir_partida_equip_name_25">Schwert des Endes</string>
+    <string name="activity_elegir_partida_equip_name_26">Domänenpanzer</string>
+    <string name="activity_elegir_partida_equip_name_27">Beinschienen des Endes</string>
+    <string name="activity_elegir_partida_equip_name_28">Siegel des Endes</string>
+    <string name="activity_elegir_partida_equip_name_29">Klinge der endgültigen Domäne</string>
+    <string name="activity_elegir_partida_equip_name_30">Panzer der endgültigen Domäne</string>
+
+    <string name="activity_elegir_partida_item_name_1">Kleiner Heiltrank</string>
+    <string name="activity_elegir_partida_item_name_2">Mittlerer Heiltrank</string>
+    <string name="activity_elegir_partida_item_name_3">Großer Heiltrank</string>
+    <string name="activity_elegir_partida_item_name_4">Elixier der Vitalität</string>
+    <string name="activity_elegir_partida_item_name_5">Kleiner Manatrank</string>
+    <string name="activity_elegir_partida_item_name_6">Mittlerer Manatrank</string>
+    <string name="activity_elegir_partida_item_name_7">Großer Manatrank</string>
+    <string name="activity_elegir_partida_item_name_8">Schriftrolle der Geschwindigkeit</string>
+    <string name="activity_elegir_partida_item_name_9">Schriftrolle des Angriffs</string>
+    <string name="activity_elegir_partida_item_name_10">Schriftrolle der Verteidigung</string>
+
+    <string name="activity_elegir_partida_skill_name_1">Feuerball</string>
+    <string name="activity_elegir_partida_skill_name_2">Gift</string>
+    <string name="activity_elegir_partida_skill_name_3">Kritischer Treffer</string>
+    <string name="activity_elegir_partida_skill_name_4">Kleine Heilung</string>
+
+    <string name="activity_elegir_partida_item_desc_1">Stellt 300 Lebenspunkte wieder her.</string>
+    <string name="activity_elegir_partida_item_desc_2">Stellt 700 Lebenspunkte wieder her.</string>
+    <string name="activity_elegir_partida_item_desc_3">Stellt 1500 Lebenspunkte wieder her.</string>
+    <string name="activity_elegir_partida_item_desc_4">Stellt 30% der Lebenspunkte wieder her.</string>
+    <string name="activity_elegir_partida_item_desc_5">Stellt 20 Manapunkte wieder her.</string>
+    <string name="activity_elegir_partida_item_desc_6">Stellt 40 Manapunkte wieder her.</string>
+    <string name="activity_elegir_partida_item_desc_7">Stellt 60 Manapunkte wieder her.</string>
+    <string name="activity_elegir_partida_item_desc_8">Verringert die Zeit zwischen automatischen Angriffen um 30%.</string>
+    <string name="activity_elegir_partida_item_desc_9">Erhöht den Angriffsschaden des Spielers um 30%.</string>
+    <string name="activity_elegir_partida_item_desc_10">Erhöht die Verteidigung des Spielers um 30%.</string>
+
+    <string name="activity_elegir_partida_skill_desc_1">Wirft eine Feuerkugel, die allen Gegnern Schaden zufügt.</string>
+    <string name="activity_elegir_partida_skill_desc_2">Wendet Gift an, das Schaden pro Sekunde verursacht.</string>
+    <string name="activity_elegir_partida_skill_desc_3">Erhöht die Chance auf einen kritischen Treffer.</string>
+    <string name="activity_elegir_partida_skill_desc_4">Stellt die Lebenspunkte des Spielers wieder her.</string>
+
+
+
+    // =================
+    // POP UP RESULTADO
+    // =================
+    <string name="popup_titulo_victoria">SIEG</string>
+    <string name="popup_titulo_derrota">NIEDERLAGE</string>
+    <string name="popup_mensaje_derrota">Du wurdest besiegt</string>
+    <string name="popup_mensaje_recompensas">+%1$d EXP    +%2$d Gold</string>
+    <string name="popup_boton_continuar">Weiter</string>
+    <string name="popup_etiqueta_nuevo">NEU</string>
+
+
+    // =================
+    // ACTIVITY SHOP
+    // =================
+    <string name="activity_shop_titulo">LADEN</string>
+    <string name="activity_shop_subtitulo">Verbessere dein Arsenal</string>
+    <string name="activity_shop_oro">Gold: %1$d</string>
+    <string name="activity_shop_volver">Zurück</string>
+    <string name="tab_items">Gegenstände</string>
+    <string name="shop_btn_comprar">Kaufen</string>
+    <string name="shop_item_cantidad">Besitz: %1$d</string>
+    <string name="shop_msg_oro_insuficiente">Nicht genug Gold</string>
+    <string name="shop_msg_comprado">Gekauft!</string>
+    <string name="moneda_oro_simbolo">Gold</string>
+
+
+    // =================
+    // ACTIVITY STATS
+    // =================
+    <string name="requiere_nivel_jugador">Erfordert Stufe %1$d</string>
+    <string name="stats_titulo">Verbesserungen</string>
+    <string name="stats_subtitle">Verbessere deinen Charakter</string>
+    <string name="stats_seccion_estadisticas">Statistiken</string>
+    <string name="tab_stats">Statistiken</string>
+    <string name="tab_skills">Fähigkeiten</string>
+    <string name="tab_passives">Passive</string>
+    <string name="prox_coming_soon">Demnächst...</string>
+
+    <string name="stats_ataque">Angriff</string>
+    <string name="stats_defensa">Verteidigung</string>
+    <string name="stats_velocidad">Auto-Angriffstempo</string>
+    <string name="stats_bola_fuego">Feuerball</string>
+    <string name="stats_veneno">Gift</string>
+    <string name="stats_critico">Krit. Treffer</string>
+    <string name="stats_curacion">Heilung</string>
+    <string name="stats_seccion_habilidades">Fähigkeiten</string>
+
+    <string name="stats_nivel_valor">Stufe %1$d (%2$d)</string>
+    <string name="stats_coste_oro">-%1$d Gold</string>
+    <string name="stats_max_info">+%1$d St. / -%2$d Gold</string>
+    <string name="stats_nivel_max">MAX STUFE</string>
+    <string name="stats_bloqueado">Gesperrt</string>
+
+    <string name="btn_reset">Reset</string>
+
+
+    // ====================
+    // ACTIVITY INVENTARIO
+    // ====================
+    <string name="inv_titulo">Inventar</string>
+    <string name="inv_subtitle">Verwalte deine Ausrüstung</string>
+    <string name="inv_seccion_equipo">Ausrüstung</string>
+    <string name="inv_seccion_habilidades">Fähigkeiten</string>
+    <string name="inv_seccion_objetos">Gegenstände</string>
+    <string name="inv_slot_arma">Waffe</string>
+    <string name="inv_slot_pechera">Brustplatte</string>
+    <string name="inv_slot_anillo">Ring</string>
+    <string name="inv_slot_pantalon">Hose</string>
+    <string name="inv_slot_skill_1">Fähigkeit 1</string>
+    <string name="inv_slot_skill_2">Fähigkeit 2</string>
+    <string name="inv_slot_item_1">Gegenstand 1</string>
+    <string name="inv_slot_item_2">Gegenstand 2</string>
+    <string name="inv_popup_selecciona">Wähle einen Gegenstand</string>
+    <string name="inv_popup_subtitle">Tippe auf einen Gegenstand, um ihn auszurüsten</string>
+
+
+    <string name="eq_filo_del_brote">Klinge des Sprosses</string>
+    <string name="eq_coraza_de_corteza">Rindenkürass</string>
+    <string name="eq_calzas_del_explorador">Späherbeinschienen</string>
+    <string name="eq_anillo_del_brote">Ring des Sprosses</string>
+    <string name="eq_espada_del_arroyo">Bachschwert</string>
+    <string name="eq_armadura_bosque_sombrio">Schattenwaldrüstung</string>
+    <string name="eq_guardapiernas_silencio">Beinschutz der Stille</string>
+    <string name="eq_anillo_del_arroyo">Bachring</string>
+    <string name="eq_hoja_bosque_antiguo">Klinge des Uralten Waldes</string>
+    <string name="eq_peto_reino_caido">Brustplatte des gefallenen Reiches</string>
+    <string name="eq_pantalon_piedra_viva">Hose aus lebendem Stein</string>
+    <string name="eq_anillo_reino_olvidado">Ring des vergessenen Reiches</string>
+    <string name="eq_maza_del_nucleo">Kernstreitkolben</string>
+    <string name="eq_placas_del_juicio">Platten des Urteils</string>
+    <string name="eq_grebas_trono_roto">Beinschienen des gebrochenen Throns</string>
+    <string name="eq_anillo_del_nucleo">Kernring</string>
+    <string name="eq_martillo_de_magma">Magmahammer</string>
+    <string name="eq_coraza_ignea">Feuerkürass</string>
+    <string name="eq_pantalon_del_abismo">Abgrundhose</string>
+    <string name="eq_sello_igneo">Feuersiegel</string>
+    <string name="eq_filo_del_caos">Klinge des Chaos</string>
+    <string name="eq_armadura_del_caos">Chaosrüstung</string>
+    <string name="eq_calzas_del_vacio">Leere-Beinschienen</string>
+    <string name="eq_sello_del_caos">Chaossiegel</string>
+    <string name="eq_espada_del_fin">Schwert des Endes</string>
+    <string name="eq_coraza_del_dominio">Herrschaftskürass</string>
+    <string name="eq_grebas_del_fin">Beinschienen des Endes</string>
+    <string name="eq_sello_del_fin">Siegel des Endes</string>
+    <string name="eq_hoja_dominio_final">Klinge der endgültigen Herrschaft</string>
+    <string name="eq_coraza_dominio_final">Kürass der endgültigen Herrschaft</string>
+    <string name="eq_grebas_dominio_final">Beinschienen der endgültigen Herrschaft</string>
+    <string name="eq_sello_dominio_final">Siegel der endgültigen Herrschaft</string>
+
+    <string name="item_pocion_vida_menor">Kleiner Heiltrank</string>
+    <string name="item_pocion_vida_media">Mittlerer Heiltrank</string>
+    <string name="item_pocion_vida_mayor">Großer Heiltrank</string>
+    <string name="item_elixir_vitalidad">Elixier der Vitalität</string>
+    <string name="item_pocion_mana_menor">Kleiner Manatrank</string>
+    <string name="item_pocion_mana_media">Mittlerer Manatrank</string>
+    <string name="item_pocion_mana_mayor">Großer Manatrank</string>
+    <string name="item_pergamino_velocidad">Schriftrolle der Geschwindigkeit</string>
+    <string name="item_pergamino_ataque">Schriftrolle des Angriffs</string>
+    <string name="item_pergamino_defensa">Schriftrolle der Verteidigung</string>
+
+    <string name="stat_vida_max">+%1$s Max. LP</string>
+    <string name="stat_mana_max">+%1$s Max. Mana</string>
+    <string name="stat_ataque">+%1$s Angriff</string>
+    <string name="stat_defensa">+%1$s Verteidigung</string>
+    <string name="stat_vel_ataque">+%1$s Angriffsgeschw.</string>
+    <string name="stat_critico">+%1$s%% Krit. Rate</string>
+    <string name="stat_danio_critico">+%1$s%% Krit. Schaden</string>
+    <string name="stat_punteria">+%1$s Genauigkeit</string>
+    <string name="stat_esquiva">+%1$s Ausweichen</string>
+    <string name="stat_vida_regen">+%1$s LP-Regen.</string>
+    <string name="stat_mana_regen">+%1$s Mana-Regen.</string>
+
+    <string name="item_attr_valor">Stärke: %1$s</string>
+    <string name="item_attr_duracion">Dauer: %1$ss</string>
+
+    <string name="stats_mana">Mana</string>
+    <string name="stats_cooldown">Abklingzeit</string>
+
+    <string name="skill_bola_de_fuego">Feuerball</string>
+    <string name="skill_veneno">Gift</string>
+    <string name="skill_golpe_critico">Kritischer Treffer</string>
+    <string name="skill_curacion_menor">Kleine Heilung</string>
+
+    <string name="passive_auto_area">Flächenangriff</string>
+    <string name="passive_double_hit">Doppelschlag</string>
+    <string name="passive_cd_reduction">Abklingzeitreduktion</string>
+    <string name="passive_mana_reduction">Manakostenreduktion</string>
+    <string name="passive_auto_area_desc">Der automatische Angriff trifft alle Gegner und verursacht %1$d%% zusätzlichen Schaden.</string>
+    <string name="passive_double_hit_desc">Der automatische Angriff hat eine %1$d%% Chance, zweimal zu treffen.</string>
+    <string name="passive_cd_reduction_desc">Verringert die Abklingzeit von Fähigkeiten um %1$d s.</string>
+    <string name="passive_mana_reduction_desc">Verringert die Manakosten von Fähigkeiten um %1$d%%.</string>
+    <string name="stat_ataque_desc">Erhöht den Grundschaden des Spielers um %1$d Punkte.</string>
+    <string name="stat_defensa_desc">Reduziert den erlittenen Schaden um %1$d Punkte.</string>
+    <string name="stat_velocidad_desc">Verringert die Zeit zwischen automatischen Angriffen des Spielers um %1$d ms.</string>
+    <string name="skill_bola_fuego_desc">Feuert einen Feuerball ab, der allen Gegnern %1$d Schaden zufügt.</string>
+    <string name="skill_veneno_desc">Wendet Gift an, das %1$d Schaden pro Sekunde verursacht.</string>
+    <string name="skill_critico_desc">Erhöht die kritische Trefferchance um %1$d%% für 3 Sekunden.</string>
+    <string name="skill_curacion_desc">Stellt %1$d Lebenspunkte wieder her.</string>
+
+    // =======================
+    // ACTIVITY FICHA JUGADOR
+    // =======================
+    <string name="ficha_titulo">SPIELERPROFIL</string>
+    <string name="seccion_nivel_jugador">SPIELERLEVEL:</string>
+    <string name="seccion_pasivas">PASSIVE</string>
+    <string name="seccion_equipamiento">AUSRÜSTUNG</string>
+    <string name="seccion_habilidades">FÄHIGKEITEN</string>
+
+    <string name="cabecera_atributo">ATTRIBUT</string>
+    <string name="cabecera_base">BASIS</string>
+    <string name="cabecera_equipo">AUSRÜST.</string>
+    <string name="cabecera_total">GESAMT</string>
+
+    <string name="estadistica_vida">Leben</string>
+    <string name="estadistica_mana">Mana</string>
+    <string name="estadistica_ataque">Angriff</string>
+    <string name="estadistica_defensa">Abwehr</string>
+    <string name="estadistica_velocidad">Tempo</string>
+    <string name="estadistica_critico">Krit. Rate</string>
+    <string name="estadistica_dano_critico">Krit. Schdn</string>
+    <string name="estadistica_punteria">Präzision</string>
+    <string name="estadistica_esquiva">Ausweichen</string>
+    <string name="estadistica_reg_vida">Reg. Leben</string>
+    <string name="estadistica_reg_mana">Reg. Mana</string>
+
+    <string name="pasiva_auto_area">Auto-Bereich</string>
+    <string name="pasiva_doble_golpe">Doppelschlag</string>
+    <string name="pasiva_red_cd">CD Reduk.</string>
+    <string name="pasiva_red_mana">Mana Reduk.</string>
+
+    <string name="etiqueta_tipo">TYP</string>
+    <string name="etiqueta_vacio">Leer</string>
+    <string name="etiqueta_primaria">PRIMÄR</string>
+    <string name="etiqueta_secundaria">SEKUNDÄR</string>
+    <string name="nivel_abreviado">Lv.</string>
+
+
+
+    // =======================
+    // ACTIVITY STATS FINALES
+    // =======================
+    <string name="final_stats_title">Abenteuerübersicht</string>
+
+    <string name="final_stats_section_general">Allgemeine Statistiken</string>
+    <string name="final_stats_total_clicks">Gesamtklicks: %1$d</string>
+    <string name="final_stats_total_attempts">Versuche insgesamt: %1$d</string>
+    <string name="final_stats_total_deaths">Tode erlitten: %1$d</string>
+    <string name="final_stats_play_time">Spielzeit: %1$s</string>
+
+    <string name="final_stats_section_bosses">Beste Zeiten gegen Bosse</string>
+    <string name="final_stats_boss_time">Boss-Phase %1$d: %2$s</string>
+    <string name="final_stats_boss_no_time">Boss-Phase %1$d: Nicht abgeschlossen</string>
+
+    <string name="final_stats_section_items">Verwendete Gegenstände</string>
+    <string name="final_stats_section_skills">Verwendete Fähigkeiten</string>
+
+    <string name="final_stats_none">Keine</string>
+
+    <string name="btn_ver_estadisticas">Zusammenfassung der Partie</string>
+
+    <string name="btn_compartir">Teilen</string>
+    <string name="share_message_body">Sieh dir meine Stats in Battle Clicker RPG an!\nKannst du sie übertreffen?</string>
+</resources>

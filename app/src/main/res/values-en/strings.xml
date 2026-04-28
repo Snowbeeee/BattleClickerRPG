@@ -1,0 +1,403 @@
+<resources>
+    // =================
+    // ACTIVITY PORTADA
+    // =================
+    <string name="app_name">Battle Clicker RPG</string>
+    <string name="activity_portada_app_name">BattleClickerRPG</string>
+    <string name="activity_portada_jugar">Play</string>
+
+    // =================
+    // ACTIVITY AJUSTES
+    // =================
+    <string name="activity_ajustes_ajustes">Settings</string>
+    <string name="activity_ajustes_titulo_audio">AUDIO</string>
+    <string name="activity_ajustes_musica">Music</string>
+    <string name="activity_ajustes_efectos">Sound effects</string>
+    <string name="activity_ajustes_titulo_general">GENERAL</string>
+    <string name="activity_ajustes_idioma">Language</string>
+    <string name="activity_ajustes_cerrar_sesion">Return to menu</string>
+    <string name="activity_ajustes_creditos">CREDITS</string>
+    <string name="creditos_creado_por">Created by:</string>
+
+
+    // =================
+    // ACTIVITY MAIN
+    // =================
+    <string name="activity_main_player_name">HP: %1$d / %2$d</string>
+    <string name="activity_main_mana_name">MP: %1$d / %2$d</string>
+    <string name="game_msg_evaded">DODGE</string>
+
+
+    // ======================
+    // ACTIVITY ELEGIR NIVEL
+    // ======================
+    <string name="activity_elegir_nivel_cargando">Loading World...</string>
+    <string name="activity_elegir_nivel_nivel">LEVEL %1$d</string>
+    <string name="activity_elegir_nivel_ajustes">Settings</string>
+    <string name="activity_elegir_nivel_estadisticas">Statistics</string>
+    <string name="activity_elegir_nivel_inventario">Inventory</string>
+    <string name="activity_elegir_nivel_tienda">Shop</string>
+    <string name="activity_elegir_nivel_nombre_fase_1">Whispering Forest</string>
+    <string name="activity_elegir_nivel_nombre_fase_2">Budding Woods</string>
+    <string name="activity_elegir_nivel_nombre_fase_3">Clear Mist Forest</string>
+    <string name="activity_elegir_nivel_nombre_fase_4">Living Stream Forest</string>
+    <string name="activity_elegir_nivel_nombre_fase_5">Ancient Forest</string>
+    <string name="activity_elegir_nivel_nombre_fase_6">Deep Root Woods</string>
+    <string name="activity_elegir_nivel_nombre_fase_7">Shadowgreen Forest</string>
+    <string name="activity_elegir_nivel_nombre_fase_8">Forest of Silence</string>
+    <string name="activity_elegir_nivel_nombre_fase_9">Threshold Forest</string>
+    <string name="activity_elegir_nivel_nombre_fase_10">Twilight Woods</string>
+
+    <string name="activity_elegir_nivel_nombre_fase_11">Core Cave</string>
+    <string name="activity_elegir_nivel_nombre_fase_12">Dark Heart Cave</string>
+    <string name="activity_elegir_nivel_nombre_fase_13">Shadow Cave</string>
+    <string name="activity_elegir_nivel_nombre_fase_14">Broken Root Cave</string>
+    <string name="activity_elegir_nivel_nombre_fase_15">Echoing Cave</string>
+    <string name="activity_elegir_nivel_nombre_fase_16">Crystal Cave</string>
+    <string name="activity_elegir_nivel_nombre_fase_17">Gentle Abyss Cave</string>
+    <string name="activity_elegir_nivel_nombre_fase_18">Deep Cave</string>
+    <string name="activity_elegir_nivel_nombre_fase_19">Lost Path Cave</string>
+    <string name="activity_elegir_nivel_nombre_fase_20">Damp Stone Cave</string>
+
+    <string name="activity_elegir_nivel_nombre_fase_21">Ancient Kingdom Ruins</string>
+    <string name="activity_elegir_nivel_nombre_fase_22">Living Stone Ruins</string>
+    <string name="activity_elegir_nivel_nombre_fase_23">Hall of the Ancients</string>
+    <string name="activity_elegir_nivel_nombre_fase_24">Ruins of Oblivion</string>
+    <string name="activity_elegir_nivel_nombre_fase_25">Buried City</string>
+    <string name="activity_elegir_nivel_nombre_fase_26">Crumbled Temple</string>
+    <string name="activity_elegir_nivel_nombre_fase_27">Fallen Forest Ruins</string>
+    <string name="activity_elegir_nivel_nombre_fase_28">Ruins of Judgment</string>
+    <string name="activity_elegir_nivel_nombre_fase_29">Broken Throne Ruins</string>
+    <string name="activity_elegir_nivel_nombre_fase_30">Forgotten Capital</string>
+
+    <string name="activity_elegir_nivel_nombre_fase_31">Shattered Volcano</string>
+    <string name="activity_elegir_nivel_nombre_fase_32">Fiery Abyss</string>
+    <string name="activity_elegir_nivel_nombre_fase_33">Burning Crater</string>
+    <string name="activity_elegir_nivel_nombre_fase_34">Natural Forge</string>
+    <string name="activity_elegir_nivel_nombre_fase_35">Ash Fields</string>
+    <string name="activity_elegir_nivel_nombre_fase_36">Magma Throne</string>
+    <string name="activity_elegir_nivel_nombre_fase_37">Volcanic Hills</string>
+    <string name="activity_elegir_nivel_nombre_fase_38">Lava Trail</string>
+    <string name="activity_elegir_nivel_nombre_fase_39">Heart of the Volcano</string>
+    <string name="activity_elegir_nivel_nombre_fase_40">Threshold of Fire</string>
+
+    <string name="activity_elegir_nivel_nombre_fase_41">Withered Lands</string>
+    <string name="activity_elegir_nivel_nombre_fase_42">Void Plains</string>
+    <string name="activity_elegir_nivel_nombre_fase_43">Throne of the Abyss</string>
+    <string name="activity_elegir_nivel_nombre_fase_44">Fortress of Chaos</string>
+    <string name="activity_elegir_nivel_nombre_fase_45">Path of Doom</string>
+    <string name="activity_elegir_nivel_nombre_fase_46">Shadow Realm</string>
+    <string name="activity_elegir_nivel_nombre_fase_47">Dark City</string>
+    <string name="activity_elegir_nivel_nombre_fase_48">Corrupt Sanctuary</string>
+    <string name="activity_elegir_nivel_nombre_fase_49">Core of the End</string>
+    <string name="activity_elegir_nivel_nombre_fase_50">Final Domain</string>
+
+
+    // =============================
+    // ACTIVITY SELECCIONAR PARTIDA
+    // =============================
+    <string name="activity_elegir_partida_titulo">Select Save Slot</string>
+    <string name="activity_elegir_partida_slot_numero">Slot %1$d</string>
+    <string name="activity_elegir_partida_info_basica">Level %1$d | Gold %2$d | Stage %3$d</string>
+    <string name="activity_elegir_partida_info_completada">Level: %1$d | Gold: %2$d | COMPLETED!</string>
+    <string name="activity_elegir_partida_hueco_libre">Empty Slot</string>
+    <string name="activity_elegir_partida_crear_nueva">+ Tap to create new game</string>
+    <string name="activity_elegir_partida_sin_equipamiento">No equipment</string>
+
+    <string name="activity_elegir_partida_dialogo_titulo">Delete Save</string>
+    <string name="activity_elegir_partida_dialogo_mensaje">Are you sure you want to delete this save?\nAll progress will be lost.</string>
+    <string name="activity_elegir_partida_boton_borrar">Delete</string>
+    <string name="activity_elegir_partida_boton_cancelar">Cancel</string>
+
+    <string name="activity_elegir_partida_equip_name_1">Sprout Blade</string>
+    <string name="activity_elegir_partida_equip_name_2">Bark Cuirass</string>
+    <string name="activity_elegir_partida_equip_name_3">Scout Leggings</string>
+    <string name="activity_elegir_partida_equip_name_4">Sprout Ring</string>
+    <string name="activity_elegir_partida_equip_name_5">Stream Sword</string>
+    <string name="activity_elegir_partida_equip_name_6">Shadow Forest Armor</string>
+    <string name="activity_elegir_partida_equip_name_7">Greaves of Silence</string>
+    <string name="activity_elegir_partida_equip_name_8">Stream Ring</string>
+    <string name="activity_elegir_partida_equip_name_9">Ancient Forest Blade</string>
+    <string name="activity_elegir_partida_equip_name_10">Fallen Kingdom Chestplate</string>
+    <string name="activity_elegir_partida_equip_name_11">Living Stone Pants</string>
+    <string name="activity_elegir_partida_equip_name_12">Ring of the Forgotten Realm</string>
+    <string name="activity_elegir_partida_equip_name_13">Core Mace</string>
+    <string name="activity_elegir_partida_equip_name_14">Judgment Plate</string>
+    <string name="activity_elegir_partida_equip_name_15">Broken Throne Greaves</string>
+    <string name="activity_elegir_partida_equip_name_16">Core Ring</string>
+    <string name="activity_elegir_partida_equip_name_17">Magma Hammer</string>
+    <string name="activity_elegir_partida_equip_name_18">Fiery Cuirass</string>
+    <string name="activity_elegir_partida_equip_name_19">Abyss Pants</string>
+    <string name="activity_elegir_partida_equip_name_20">Fiery Seal</string>
+    <string name="activity_elegir_partida_equip_name_21">Chaos Edge</string>
+    <string name="activity_elegir_partida_equip_name_22">Chaos Armor</string>
+    <string name="activity_elegir_partida_equip_name_23">Void Leggings</string>
+    <string name="activity_elegir_partida_equip_name_24">Chaos Seal</string>
+    <string name="activity_elegir_partida_equip_name_25">Sword of the End</string>
+    <string name="activity_elegir_partida_equip_name_26">Dominion Cuirass</string>
+    <string name="activity_elegir_partida_equip_name_27">Greaves of the End</string>
+    <string name="activity_elegir_partida_equip_name_28">Seal of the End</string>
+    <string name="activity_elegir_partida_equip_name_29">Blade of Final Dominion</string>
+    <string name="activity_elegir_partida_equip_name_30">Cuirass of Final Dominion</string>
+
+    <string name="activity_elegir_partida_item_name_1">Minor Health Potion</string>
+    <string name="activity_elegir_partida_item_name_2">Medium Health Potion</string>
+    <string name="activity_elegir_partida_item_name_3">Major Health Potion</string>
+    <string name="activity_elegir_partida_item_name_4">Elixir of Vitality</string>
+    <string name="activity_elegir_partida_item_name_5">Minor Mana Potion</string>
+    <string name="activity_elegir_partida_item_name_6">Medium Mana Potion</string>
+    <string name="activity_elegir_partida_item_name_7">Major Mana Potion</string>
+    <string name="activity_elegir_partida_item_name_8">Speed Scroll</string>
+    <string name="activity_elegir_partida_item_name_9">Attack Scroll</string>
+    <string name="activity_elegir_partida_item_name_10">Defense Scroll</string>
+
+
+    <string name="activity_elegir_partida_skill_name_1">Fireball</string>
+    <string name="activity_elegir_partida_skill_name_2">Poison</string>
+    <string name="activity_elegir_partida_skill_name_3">Critical Hit</string>
+    <string name="activity_elegir_partida_skill_name_4">Minor Heal</string>
+
+    <string name="activity_elegir_partida_item_desc_1">Restores 300 health points.</string>
+    <string name="activity_elegir_partida_item_desc_2">Restores 700 health points.</string>
+    <string name="activity_elegir_partida_item_desc_3">Restores 1500 health points.</string>
+    <string name="activity_elegir_partida_item_desc_4">Restores 30% of maximum health.</string>
+    <string name="activity_elegir_partida_item_desc_5">Restores 20 mana points.</string>
+    <string name="activity_elegir_partida_item_desc_6">Restores 40 mana points.</string>
+    <string name="activity_elegir_partida_item_desc_7">Restores 60 mana points.</string>
+    <string name="activity_elegir_partida_item_desc_8">Reduces the time between automatic attacks by 30%.</string>
+    <string name="activity_elegir_partida_item_desc_9">Increases the players attack damage by 30%.</string>
+    <string name="activity_elegir_partida_item_desc_10">Increases the players defense by 30%.</string>
+
+    <string name="activity_elegir_partida_skill_desc_1">Launches a fireball that deals damage to all enemies.</string>
+    <string name="activity_elegir_partida_skill_desc_2">Applies poison that deals damage per second.</string>
+    <string name="activity_elegir_partida_skill_desc_3">Increases the chance to land a critical hit.</string>
+    <string name="activity_elegir_partida_skill_desc_4">Restores the players health.</string>
+
+
+
+    // =================
+    // POP UP RESULTADO
+    // =================
+    // =================
+    <string name="popup_titulo_victoria">VICTORY</string>
+    <string name="popup_titulo_derrota">DEFEAT</string>
+    <string name="popup_mensaje_derrota">You were defeated</string>
+    <string name="popup_mensaje_recompensas">+%1$d EXP    +%2$d Gold</string>
+    <string name="popup_boton_continuar">Continue</string>
+    <string name="popup_etiqueta_nuevo">NEW</string>
+
+
+    // =================
+    // ACTIVITY SHOP
+    // =================
+    <string name="activity_shop_titulo">SHOP</string>
+    <string name="activity_shop_subtitulo">Improve your arsenal</string>
+    <string name="activity_shop_oro">Gold: %1$d</string>
+    <string name="activity_shop_volver">Back</string>
+    <string name="tab_items">Items</string>
+    <string name="shop_btn_comprar">Buy</string>
+    <string name="shop_item_cantidad">Owned: %1$d</string>
+    <string name="shop_msg_oro_insuficiente">Not enough gold</string>
+    <string name="shop_msg_comprado">Purchased!</string>
+    <string name="moneda_oro_simbolo">Gold</string>
+
+
+
+    // =================
+    // ACTIVITY STATS
+    // =================
+    <string name="requiere_nivel_jugador">Requires level %1$d</string>
+    <string name="stats_titulo">Upgrades</string>
+    <string name="stats_subtitle">Upgrade your character</string>
+    <string name="stats_seccion_estadisticas">Statistics</string>
+    <string name="tab_stats">Stats</string>
+    <string name="tab_skills">Skills</string>
+    <string name="tab_passives">Passives</string>
+    <string name="prox_coming_soon">Coming Soon...</string>
+
+    <string name="stats_ataque">Attack</string>
+    <string name="stats_defensa">Defense</string>
+    <string name="stats_velocidad">Auto-Attack Speed</string>
+    <string name="stats_bola_fuego">Fireball</string>
+    <string name="stats_veneno">Poison</string>
+    <string name="stats_critico">Critical Hit</string>
+    <string name="stats_curacion">Healing</string>
+    <string name="stats_seccion_habilidades">Skills</string>
+
+    <string name="stats_nivel_valor">Level %1$d (%2$d)</string>
+    <string name="stats_coste_oro">-%1$d Gold</string>
+    <string name="stats_max_info">+%1$d Lvl / -%2$d Gold</string>
+    <string name="stats_nivel_max">MAX LEVEL</string>
+    <string name="stats_bloqueado">Locked</string>
+
+    <string name="btn_reset">Reset</string>
+
+
+    // ====================
+    // ACTIVITY INVENTARIO
+    // ====================
+    <string name="inv_titulo">Inventory</string>
+    <string name="inv_subtitle">Manage your gear</string>
+    <string name="inv_seccion_equipo">Equipment</string>
+    <string name="inv_seccion_habilidades">Skills</string>
+    <string name="inv_seccion_objetos">Items</string>
+    <string name="inv_slot_arma">Weapon</string>
+    <string name="inv_slot_pechera">Chest</string>
+    <string name="inv_slot_anillo">Ring</string>
+    <string name="inv_slot_pantalon">Pants</string>
+    <string name="inv_slot_skill_1">Skill 1</string>
+    <string name="inv_slot_skill_2">Skill 2</string>
+    <string name="inv_slot_item_1">Item 1</string>
+    <string name="inv_slot_item_2">Item 2</string>
+    <string name="inv_popup_selecciona">Select an item</string>
+    <string name="inv_popup_subtitle">Tap an item to equip it</string>
+
+
+    <string name="eq_filo_del_brote">Sprout Edge</string>
+    <string name="eq_coraza_de_corteza">Bark Cuirass</string>
+    <string name="eq_calzas_del_explorador">Scout Leggings</string>
+    <string name="eq_anillo_del_brote">Sprout Ring</string>
+    <string name="eq_espada_del_arroyo">Stream Sword</string>
+    <string name="eq_armadura_bosque_sombrio">Shadow Forest Armor</string>
+    <string name="eq_guardapiernas_silencio">Greaves of Silence</string>
+    <string name="eq_anillo_del_arroyo">Stream Ring</string>
+    <string name="eq_hoja_bosque_antiguo">Ancient Forest Blade</string>
+    <string name="eq_peto_reino_caido">Fallen Kingdom Chestplate</string>
+    <string name="eq_pantalon_piedra_viva">Living Stone Pants</string>
+    <string name="eq_anillo_reino_olvidado">Forgotten Kingdom Ring</string>
+    <string name="eq_maza_del_nucleo">Core Mace</string>
+    <string name="eq_placas_del_juicio">Plates of Judgment</string>
+    <string name="eq_grebas_trono_roto">Broken Throne Greaves</string>
+    <string name="eq_anillo_del_nucleo">Core Ring</string>
+    <string name="eq_martillo_de_magma">Magma Hammer</string>
+    <string name="eq_coraza_ignea">Igneous Cuirass</string>
+    <string name="eq_pantalon_del_abismo">Abyss Pants</string>
+    <string name="eq_sello_igneo">Igneous Seal</string>
+    <string name="eq_filo_del_caos">Chaos Edge</string>
+    <string name="eq_armadura_del_caos">Chaos Armor</string>
+    <string name="eq_calzas_del_vacio">Void Leggings</string>
+    <string name="eq_sello_del_caos">Chaos Seal</string>
+    <string name="eq_espada_del_fin">Sword of the End</string>
+    <string name="eq_coraza_del_dominio">Dominion Cuirass</string>
+    <string name="eq_grebas_del_fin">Greaves of the End</string>
+    <string name="eq_sello_del_fin">Seal of the End</string>
+    <string name="eq_hoja_dominio_final">Final Dominion Blade</string>
+    <string name="eq_coraza_dominio_final">Final Dominion Cuirass</string>
+    <string name="eq_grebas_dominio_final">Final Dominion Greaves</string>
+    <string name="eq_sello_dominio_final">Final Dominion Seal</string>
+
+    <string name="item_pocion_vida_menor">Minor Health Potion</string>
+    <string name="item_pocion_vida_media">Medium Health Potion</string>
+    <string name="item_pocion_vida_mayor">Major Health Potion</string>
+    <string name="item_elixir_vitalidad">Elixir of Vitality</string>
+    <string name="item_pocion_mana_menor">Minor Mana Potion</string>
+    <string name="item_pocion_mana_media">Medium Mana Potion</string>
+    <string name="item_pocion_mana_mayor">Major Mana Potion</string>
+    <string name="item_pergamino_velocidad">Speed Scroll</string>
+    <string name="item_pergamino_ataque">Attack Scroll</string>
+    <string name="item_pergamino_defensa">Defense Scroll</string>
+
+    <string name="stat_vida_max">+%1$s Max HP</string>
+    <string name="stat_mana_max">+%1$s Max Mana</string>
+    <string name="stat_ataque">+%1$s Attack</string>
+    <string name="stat_defensa">+%1$s Defense</string>
+    <string name="stat_vel_ataque">+%1$s Atk Speed</string>
+    <string name="stat_critico">+%1$s%% Crit Rate</string>
+    <string name="stat_danio_critico">+%1$s%% Crit Dmg</string>
+    <string name="stat_punteria">+%1$s Accuracy</string>
+    <string name="stat_esquiva">+%1$s Evasion</string>
+    <string name="stat_vida_regen">+%1$s HP Regen</string>
+    <string name="stat_mana_regen">+%1$s Mana Regen</string>
+
+    <string name="item_attr_valor">Power: %1$s</string>
+    <string name="item_attr_duracion">Duration: %1$ss</string>
+
+    <string name="stats_mana">Mana</string>
+    <string name="stats_cooldown">Cooldown</string>
+
+    <string name="skill_bola_de_fuego">Fireball</string>
+    <string name="skill_veneno">Poison</string>
+    <string name="skill_golpe_critico">Critical Hit</string>
+    <string name="skill_curacion_menor">Minor Healing</string>
+
+    <string name="passive_auto_area">Area Auto Attack</string>
+    <string name="passive_double_hit">Double Hit</string>
+    <string name="passive_cd_reduction">Cooldown Reduction</string>
+    <string name="passive_mana_reduction">Mana Cost Reduction</string>
+    <string name="passive_auto_area_desc">Auto attacks hit all enemies, dealing %1$d%% additional damage.</string>
+    <string name="passive_double_hit_desc">Auto attacks have a %1$d%% chance to hit twice.</string>
+    <string name="passive_cd_reduction_desc">Reduces skill cooldowns by %1$d s.</string>
+    <string name="passive_mana_reduction_desc">Reduces skill mana cost by %1$d%%.</string>
+    <string name="stat_ataque_desc">Increases the players base damage by %1$d points.</string>
+    <string name="stat_defensa_desc">Reduces the damage taken by %1$d points.</string>
+    <string name="stat_velocidad_desc">Reduces the time between the players automatic attacks by %1$d ms.</string>
+    <string name="skill_bola_fuego_desc">Launches a fireball that deals %1$d damage to all enemies.</string>
+    <string name="skill_veneno_desc">Applies poison that deals %1$d damage per second.</string>
+    <string name="skill_critico_desc">Increases critical hit chance by %1$d%% for 3 seconds.</string>
+    <string name="skill_curacion_desc">Restores %1$d health points.</string>
+
+
+    // =======================
+    // ACTIVITY FICHA JUGADOR
+    // =======================
+    <string name="ficha_titulo">PLAYER SHEET</string>
+    <string name="seccion_nivel_jugador">PLAYER LEVEL:</string>
+    <string name="seccion_pasivas">PASSIVES</string>
+    <string name="seccion_equipamiento">EQUIPMENT</string>
+    <string name="seccion_habilidades">SKILLS</string>
+
+    <string name="cabecera_atributo">ATTRIBUTE</string>
+    <string name="cabecera_base">BASE</string>
+    <string name="cabecera_equipo">EQUIP</string>
+    <string name="cabecera_total">TOTAL</string>
+
+    <string name="estadistica_vida">Health</string>
+    <string name="estadistica_mana">Mana</string>
+    <string name="estadistica_ataque">Attack</string>
+    <string name="estadistica_defensa">Defense</string>
+    <string name="estadistica_velocidad">Speed</string>
+    <string name="estadistica_critico">Crit Rate</string>
+    <string name="estadistica_dano_critico">Crit Dmg</string>
+    <string name="estadistica_punteria">Accuracy</string>
+    <string name="estadistica_esquiva">Evasion</string>
+    <string name="estadistica_reg_vida">HP Regen</string>
+    <string name="estadistica_reg_mana">MP Regen</string>
+
+    <string name="pasiva_auto_area">Auto Area</string>
+    <string name="pasiva_doble_golpe">Double Hit</string>
+    <string name="pasiva_red_cd">CD Reduct.</string>
+    <string name="pasiva_red_mana">Mana Reduct.</string>
+
+    <string name="etiqueta_tipo">TYPE</string>
+    <string name="etiqueta_vacio">Empty</string>
+    <string name="etiqueta_primaria">PRIMARY</string>
+    <string name="etiqueta_secundaria">SECONDARY</string>
+    <string name="nivel_abreviado">Lv.</string>
+
+
+
+    // =======================
+    // ACTIVITY STATS FINALES
+    // =======================
+    <string name="final_stats_title">Adventure Summary</string>
+
+    <string name="final_stats_section_general">General statistics</string>
+    <string name="final_stats_total_clicks">Total clicks: %1$d</string>
+    <string name="final_stats_total_attempts">Attempts made: %1$d</string>
+    <string name="final_stats_total_deaths">Deaths suffered: %1$d</string>
+    <string name="final_stats_play_time">Time played: %1$s</string>
+
+    <string name="final_stats_section_bosses">Best boss clear times</string>
+    <string name="final_stats_boss_time">Boss phase %1$d: %2$s</string>
+    <string name="final_stats_boss_no_time">Boss phase %1$d: Not completed</string>
+
+    <string name="final_stats_section_items">Items used</string>
+    <string name="final_stats_section_skills">Skills used</string>
+
+    <string name="final_stats_none">None</string>
+
+    <string name="btn_ver_estadisticas">View run statistics</string>
+
+    <string name="btn_compartir">Share</string>
+    <string name="share_message_body">Check out my stats in Battle Clicker RPG!\nCan you beat them?</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Marrón del resto de la interfaz -->
+    <solid android:color="#3E2723"/>
+
+    <!-- Borde naranja -->
+    <stroke
+        android:width="3dp"
+        android:color="#FFB74D"/>
+
+    <corners android:radius="18dp"/>
+
+    <padding
+        android:left="8dp"
+        android:top="8dp"
+        android:right="8dp"
+        android:bottom="8dp"/>
+</shape>

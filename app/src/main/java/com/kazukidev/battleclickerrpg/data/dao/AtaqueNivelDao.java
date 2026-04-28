@@ -1,0 +1,94 @@
+package com.kazukidev.battleclickerrpg.data.dao;
+
+import android.database.Cursor;
+import android.database.sqlite.SQLiteDatabase;
+
+import com.kazukidev.battleclickerrpg.data.contract.AtaqueNivelContract;
+
+public class AtaqueNivelDao {
+
+    private final SQLiteDatabase db;
+
+    public AtaqueNivelDao(SQLiteDatabase db) {
+        this.db = db;
+    }
+
+    public int getAtaquePorNivel(int nivel) {
+        int valor = 0;
+        try (Cursor c = db.query(
+                AtaqueNivelContract.TABLE,
+                new String[]{AtaqueNivelContract.COL_VALOR},
+                AtaqueNivelContract.COL_NIVEL + "=?",
+                new String[]{String.valueOf(nivel)},
+                null, null, null
+        )) {
+            if (c.moveToFirst()) {
+                valor = c.getInt(c.getColumnIndexOrThrow(AtaqueNivelContract.COL_VALOR));
+            }
+        }
+        return valor;
+    }
+
+    public int getCosteSiguienteNivel(int nivelActual) {
+        int coste = -1; // -1 significa que no se puede subir más o no hay datos
+        try (Cursor c = db.query(
+                AtaqueNivelContract.TABLE,
+                new String[]{AtaqueNivelContract.COL_ORO_NEXT},
+                AtaqueNivelContract.COL_NIVEL + "=?",
+                new String[]{String.valueOf(nivelActual)},
+                null, null, null
+        )) {
+            if (c.moveToFirst()) {
+                coste = c.getInt(c.getColumnIndexOrThrow(AtaqueNivelContract.COL_ORO_NEXT));
+            }
+        }
+        return coste;
+    }
+
+    public int getCosteTotalParaNiveles(int nivelDesde, int cantidadNiveles) {
+        if (cantidadNiveles <= 0) return 0;
+        int costeTotal = 0;
+        String[] columns = {AtaqueNivelContract.COL_ORO_NEXT};
+        String selection = AtaqueNivelContract.COL_NIVEL + " >= ? AND " + AtaqueNivelContract.COL_NIVEL + " < ?";
+        String[] selectionArgs = {String.valueOf(nivelDesde), String.valueOf(nivelDesde + cantidadNiveles)};
+
+        try (Cursor c = db.query(AtaqueNivelContract.TABLE, columns, selection, selectionArgs, null, null, null)) {
+            while (c.moveToNext()) {
+                costeTotal += c.getInt(c.getColumnIndexOrThrow(AtaqueNivelContract.COL_ORO_NEXT));
+            }
+        }
+        return costeTotal;
+    }
+
+    public int calculateMaxLevels(int nivelActual, int oroDisponible, int nivelJugador) {
+        int levelsCanAfford = 0;
+        int tempOro = oroDisponible;
+        int maxLevelInDb = Math.min(50, nivelJugador); // Asumiendo que el máx nivel en la tabla es 50
+
+        for (int i = nivelActual; i < maxLevelInDb; i++) {
+            int costeSiguiente = getCosteSiguienteNivel(i);
+            if (costeSiguiente != -1 && tempOro >= costeSiguiente) {
+                tempOro -= costeSiguiente;
+                levelsCanAfford++;
+            } else {
+                break; // No hay más oro o se ha alcanzado el nivel máximo de la tabla
+            }
+        }
+        return levelsCanAfford;
+    }
+
+    public int devolverOro(int nivelActual) {
+        int oroRecuperado = 0;
+        // Suma el coste de los niveles desde 1 hasta el nivel ANTERIOR al actual
+        String[] columns = {AtaqueNivelContract.COL_ORO_NEXT};
+        String selection = AtaqueNivelContract.COL_NIVEL + " < ?";
+        String[] selectionArgs = {String.valueOf(nivelActual)};
+
+        try (Cursor c = db.query(AtaqueNivelContract.TABLE, columns, selection, selectionArgs, null, null, null)) {
+            while (c.moveToNext()) {
+                oroRecuperado += c.getInt(c.getColumnIndexOrThrow(AtaqueNivelContract.COL_ORO_NEXT));
+            }
+        }
+        return oroRecuperado;
+    }
+}

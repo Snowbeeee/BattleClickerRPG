@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="titulo_size">28sp</dimen>
+    <dimen name="subtitulo_size">24sp</dimen>
+    <dimen name="texto_normal">16sp</dimen>
+    <dimen name="texto_peque">12sp</dimen>
+
+    <dimen name="margin_bloque">32dp</dimen>
+    <dimen name="margin_normal">16dp</dimen>
+    <dimen name="margin_peque">8dp</dimen>
+    <dimen name="padding_card">20dp</dimen>
+
+    <dimen name="altura_boton">56dp</dimen>
+    <dimen name="size_icono">48dp</dimen>
+
+    <dimen name="inventory_row_padding">24dp</dimen>
+</resources>

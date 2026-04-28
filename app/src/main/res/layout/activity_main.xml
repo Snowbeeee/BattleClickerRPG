@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#121212">
+
+
+        <!-- ======================
+             HUD JUGADOR
+        ====================== -->
+
+        <LinearLayout
+            android:id="@+id/hudJugador"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="2dp">
+
+            <LinearLayout
+                android:id="@+id/groupVida"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/txtVidaJugador"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/activity_main_player_name"
+                    android:textColor="@android:color/white"
+                    android:textSize="18sp"
+                    android:layout_marginEnd="8dp"/>
+
+                <FrameLayout
+                    android:id="@+id/containerBarraVida"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <ProgressBar
+                        android:id="@+id/barraVidaJugador"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="10dp"
+                        android:progressDrawable="@drawable/bg_player_hp"/>
+                </FrameLayout>
+            </LinearLayout>
+
+            <View android:id="@+id/spacerHUD" android:layout_width="1dp" android:layout_height="8dp"/>
+
+            <LinearLayout
+                android:id="@+id/groupMana"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/txtManaJugador"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Mana: 0 / 0"
+                    android:textColor="#64B5F6"
+                    android:textSize="12sp"
+                    android:layout_marginEnd="8dp"/>
+
+                <FrameLayout
+                    android:id="@+id/containerBarraMana"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp">
+                    <ProgressBar
+                        android:id="@+id/barraManaJugador"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="8dp"
+                        android:progressDrawable="@drawable/bg_player_mana"/>
+                </FrameLayout>
+
+                <LinearLayout
+                    android:id="@+id/buffsContainer"
+                    android:layout_width="120dp"
+                    android:layout_height="24dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"/>
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- ======================
+             ZONA COMBATE (SIN SCROLL)
+        ====================== -->
+        <FrameLayout
+            android:id="@+id/combatArea"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="#000000">
+
+            <!-- CONTENEDOR CON ASPECT RATIO FIJO -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/combatStage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:layout_constraintDimensionRatio="16:9"
+                android:layout_gravity="center">
+
+                <!-- FONDO -->
+                <ImageView
+                    android:id="@+id/imgFondoFase"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:scaleType="centerCrop"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"/>
+
+                <!-- ENEMIGOS -->
+                <LinearLayout
+                    android:id="@+id/enemigosContainer"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    app:layout_constraintTop_toTopOf="@id/imgFondoFase"
+                    app:layout_constraintBottom_toBottomOf="@id/imgFondoFase"
+                    app:layout_constraintStart_toStartOf="@id/imgFondoFase"
+                    app:layout_constraintEnd_toEndOf="@id/imgFondoFase"/>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+        </FrameLayout>
+
+        <!-- ======================
+             BARRA ACCIONES
+        ====================== -->
+        <include layout="@layout/bottom_bar"/>
+    </LinearLayout>
+    <View
+        android:id="@+id/damageOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#FF0000"
+        android:alpha="0"
+        android:clickable="false"/>
+
+</FrameLayout>

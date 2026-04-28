@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- Fondos -->
+    <color name="popup_bg">#1E1E1E</color>
+
+    <!-- Textos -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+
+    <!-- Estados -->
+    <color name="victory_green">#4CAF50</color>
+    <color name="defeat_red">#E53935</color>
+
+    <!-- Botón -->
+    <color name="button_bg">#4A4A4A</color>
+    <color name="button_bg_pressed">#616161</color>
+</resources>

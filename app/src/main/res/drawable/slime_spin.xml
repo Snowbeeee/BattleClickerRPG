@@ -1,0 +1,13 @@
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android"
+    android:oneshot="false">
+
+    <item android:drawable="@drawable/cargando1" android:duration="300"/>
+    <item android:drawable="@drawable/cargando2" android:duration="300"/>
+    <item android:drawable="@drawable/cargando3" android:duration="300"/>
+    <item android:drawable="@drawable/cargando4" android:duration="300"/>
+    <item android:drawable="@drawable/cargando5" android:duration="300"/>
+    <item android:drawable="@drawable/cargando6" android:duration="300"/>
+    <item android:drawable="@drawable/cargando7" android:duration="300"/>
+    <item android:drawable="@drawable/cargando8" android:duration="300"/>
+
+</animation-list>

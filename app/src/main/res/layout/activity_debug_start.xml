@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#121212">
+
+    <TextView
+        android:id="@+id/txtInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@android:color/white"
+        android:textSize="14sp"
+        android:layout_marginBottom="24dp"/>
+
+    <EditText
+        android:id="@+id/edtJugadorId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Jugador ID (ej: 1)"
+        android:inputType="number"
+        android:textColor="@android:color/white"
+        android:textColorHint="#888888"/>
+
+    <EditText
+        android:id="@+id/edtFaseId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Fase ID (ej: 1)"
+        android:inputType="number"
+        android:layout_marginTop="12dp"
+        android:textColor="@android:color/white"
+        android:textColorHint="#888888"/>
+
+    <Button
+        android:id="@+id/btnStartCombat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="INICIAR COMBATE"
+        android:layout_marginTop="24dp"/>
+
+</LinearLayout>
